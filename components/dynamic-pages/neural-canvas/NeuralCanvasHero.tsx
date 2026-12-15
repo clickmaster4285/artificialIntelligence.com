@@ -1202,17 +1202,25 @@ export function NeuralCanvasHero({
             preset="blur"
             delay={0.2}
           >
-            <p
-              className={cn(
-                "mt-5 max-w-[660px]",
-                "text-base",
-                "leading-[1.8]",
-                "text-white/52",
-                "sm:text-lg",
-              )}
-            >
-              {hero.description}
-            </p>
+            {hero.description
+              .split(/\n\s*\n/)
+              .map((paragraph, paragraphIndex) => (
+                <p
+                  key={`${paragraph.slice(0, 30)}-${paragraphIndex}`}
+                  className={cn(
+                    paragraphIndex === 0
+                      ? "mt-5"
+                      : "mt-4",
+                    "max-w-[660px]",
+                    "text-base",
+                    "leading-[1.8]",
+                    "text-white/52",
+                    "sm:text-lg",
+                  )}
+                >
+                  {paragraph}
+                </p>
+              ))}
           </MotionReveal>
 
           <MotionReveal

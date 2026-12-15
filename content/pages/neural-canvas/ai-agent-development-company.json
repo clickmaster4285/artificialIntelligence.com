@@ -2,12 +2,12 @@
   "slug": "ai-agent-development-company",
   "status": "published",
   "seo": {
-    "title": "AI Agent Development Company | ClickMasters AI",
-    "description": "AI agent development company building single and multi-agent systems with tool use, approval gates, memory and security hardening. From $45K, fixed-price.",
+    "title": "AI Agent Development Services | Clickmasters AI",
+    "description": "AI agent development services for US businesses. Clickmasters builds custom AI agents, multi-agent systems, and workflow automation with human oversight.",
     "canonical": "/ai-agent-development-company/",
-    "primaryKeyword": "ai agent development company",
+    "primaryKeyword": "ai agent development services",
     "secondaryKeywords": [
-      "ai agent development services",
+      "ai agent development company",
       "custom ai agents",
       "multi-agent system development",
       "enterprise ai agents",
@@ -18,7 +18,7 @@
   },
   "schema": {
     "service": true,
-    "organization": true,
+    "organization": false,
     "breadcrumbs": true,
     "faq": true
   },
@@ -32,20 +32,13 @@
     "customCursor": true
   },
   "hero": {
-    "eyebrow": "Agents That Act Reliably and Safely",
-    "title": "AI Agent Development Company",
-    "highlightedText": "From $45K",
-    "description": "ClickMasters builds AI agents that plan and carry out multi-step work across your systems — calling APIs, updating records and coordinating with people — with the reliability engineering, approval gates, audit trails and security hardening that production agents need. We scope every agent around a defined workflow and a task-completion test suite, so you know what it can do before it touches real data.",
+    "title": "AI Agent Development Services for US Businesses",
+    "description": "Build AI agents that help your business handle complex tasks, coordinate workflows, and work with existing business systems. Clickmasters provides AI agent development services for US businesses that need more than a basic chatbot or simple automation.\n\nWe develop custom single-agent workflows, multi-agent systems, human-in-the-loop agents, and enterprise agent platforms. Our solutions can include persistent memory, system integrations, and security testing to support controlled, reliable business operations.\n\nWhether you want to automate a specific process or build an agent platform across your organization, we help turn your requirements into a practical development solution.",
     "primaryCta": {
-      "label": "Get a Free Agent Scoping Session",
-      "href": "#consultation",
-      "ariaLabel": "Get a free AI agent scoping session with 24-hour response"
+      "label": "Discuss your AI agent project with Clickmasters AI",
+      "href": "https://clickmastersartificialintelligencecompany.com/contact"
     },
-    "secondaryCta": {
-      "label": "Explore Agent Types",
-      "href": "#capabilities"
-    },
-    "trustText": "Fixed-price · Full IP ownership · Human-in-the-loop by design",
+    "trustText": "Email hello@clickmastersartificialintelligencecompany.com or call +1 325 202 4074 to discuss your requirements.",
     "visual": {
       "type": "neural-sphere",
       "label": "Agent stack",
@@ -60,252 +53,314 @@
   },
   "sections": [
     {
-      "id": "capabilities",
-      "type": "feature-grid",
-      "eyebrow": "What We Build",
-      "title": "AI agents engineered for production, not demos",
-      "description": "Agents execute real actions, so we design for failure modes, permissions and oversight from day one.",
+      "id": "custom-ai-agent-development",
+      "type": "rich-text",
+      "title": "Custom AI Agent Development Services for Business Workflows",
       "tone": "default",
-      "width": "wide",
-      "animation": "stagger",
-      "variant": "bento",
-      "columns": 2,
-      "items": [
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "title": "Single-Agent Workflows",
-          "description": "One agent with a defined tool set — CRM, ERP, search, internal APIs — handling a well-scoped workflow end to end with validation at every step.",
-          "icon": "bot",
-          "label": "Most Common",
-          "metric": "$45K–$150K · 12–24 weeks",
-          "link": {
-            "label": "What is an AI agent?",
-            "href": "/glossary/ai-agent/"
-          }
-        },
-        {
-          "title": "Multi-Agent Systems",
-          "description": "A supervisor agent that decomposes complex tasks and delegates to specialist agents, with shared state management and per-agent tracing.",
-          "icon": "network",
-          "label": "Coordination",
-          "metric": "$100K–$250K · 18–32 weeks",
-          "link": {
-            "label": "What is a multi-agent system?",
-            "href": "/glossary/multi-agent-system/"
-          }
-        },
-        {
-          "title": "Human-in-the-Loop Agents",
-          "description": "Approval gates for irreversible actions, with approval UI, notifications, timeout handling and a complete audit trail.",
-          "icon": "shield",
-          "label": "Oversight",
-          "metric": "$70K–$160K · 14–26 weeks"
-        },
-        {
-          "title": "Agents with Persistent Memory",
-          "description": "Long-running agents that remember prior sessions and context through vector-backed episodic and semantic memory with careful retrieval logic.",
-          "icon": "database",
-          "label": "Memory",
-          "metric": "$80K–$180K · 16–28 weeks",
-          "link": {
-            "label": "What is agentic memory?",
-            "href": "/glossary/agentic-memory/"
-          }
-        },
-        {
-          "title": "Enterprise Agent Platforms",
-          "description": "Shared orchestration, monitoring and security for many agent workflows across departments.",
-          "icon": "cloud",
-          "label": "Platform",
-          "metric": "$200K–$500K+ · 24–40 weeks"
-        },
-        {
-          "title": "Agent Security and Red Teaming",
-          "description": "Prompt injection testing, tool-permission and access review, and output validation for agents you already run or plan to launch.",
-          "icon": "search",
-          "label": "Security",
-          "metric": "$30K–$70K · 6–14 weeks",
-          "link": {
-            "label": "What is agentic security?",
-            "href": "/glossary/agentic-security/"
-          }
+          "paragraphs": [
+            "AI agents can do more than respond to questions. They can work through tasks, use connected business systems, and support multi-step processes based on defined goals and instructions.",
+            "Clickmasters builds custom AI agents around your business requirements. We focus on the workflow the agent needs to handle, the systems it needs to connect with, and the level of human oversight required.",
+            "Our AI agent development solutions can help businesses:"
+          ],
+          "bullets": [
+            "Reduce repetitive work across business processes.",
+            "Coordinate tasks that involve multiple steps or systems.",
+            "Support employees with access to relevant business information.",
+            "Connect AI-driven workflows with CRM and ERP systems.",
+            "Keep people involved in decisions that need human review.",
+            "Build controlled agent systems for enterprise use."
+          ],
+          "closingParagraphs": [
+            "The right approach depends on the task. A single-agent workflow may be enough for a focused process, while more complex operations may need multiple agents working together. For processes that need broader task automation, explore our [AI automation services](https://clickmastersartificialintelligencecompany.com/ai-automation-services)."
+          ]
         }
       ]
     },
     {
-      "id": "agent-vs-automation",
+      "id": "about-clickmasters-ai",
       "type": "rich-text",
-      "eyebrow": "Choosing the Approach",
-      "title": "AI agent or AI automation workflow?",
+      "title": "About Clickmasters AI",
       "tone": "surface",
       "width": "content",
       "animation": "mask-reveal",
       "layout": "sticky-heading",
       "blocks": [
         {
-          "heading": "AI automation workflow ($15,000–$60,000)",
           "paragraphs": [
-            "A pre-defined sequence of steps with fixed decision logic. It handles variable inputs such as documents and unstructured text but follows a fixed process path — lower cost and predictable behaviour. Best for document processing, email triage, report generation and data extraction."
-          ],
-          "links": [
-            {
-              "label": "Explore AI automation services",
-              "href": "/ai-automation-services/"
-            }
-          ]
-        },
-        {
-          "heading": "AI agent ($45,000–$200,000+)",
-          "paragraphs": [
-            "Dynamically decides which steps to take based on intermediate results and can handle situations the developer did not anticipate. It costs more and needs more reliability engineering, but suits open-ended work such as research, complex customer-service cases and multi-step resolution."
-          ]
-        },
-        {
-          "heading": "What makes agents expensive to get right",
-          "paragraphs": [
-            "Each tool integration needs authentication, rate limiting, retries and tests. Reliability engineering — step validation, error classification and fallback behaviour — adds 20–35% to scope. Approval workflows, memory and security hardening are scoped explicitly so there are no surprises."
+            "Clickmasters AI is a software development company with experience delivering digital solutions across different business needs. We bring over 10 years of experience, with 200+ projects delivered, 50+ clients served, and experience across 12+ industries.",
+            "We approach AI agent development as a business and engineering project. That means understanding the process before deciding how an agent should work, what systems it needs to access, and where people should remain involved.",
+            "Our team develops custom AI solutions based on each project's requirements. You can also explore our wider [AI development services](https://clickmastersartificialintelligencecompany.com/ai-development) and [generative AI development solutions](https://clickmastersartificialintelligencecompany.com/generative-ai-development)."
           ]
         }
       ]
     },
     {
-      "id": "pricing-reference",
-      "type": "table",
-      "eyebrow": "Transparent Investment",
-      "title": "AI agent development pricing reference",
-      "description": "Fixed-price ranges by agent type. Your final quote is fixed after a free scoping conversation.",
-      "tone": "contrast",
-      "width": "wide",
-      "animation": "horizontal-reveal",
-      "variant": "pricing",
-      "columns": [
+      "id": "ai-agent-development-services",
+      "type": "rich-text",
+      "title": "Our AI Agent Development Services",
+      "tone": "default",
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "key": "agent",
-          "label": "Agent Type",
-          "align": "left",
-          "width": "40%"
+          "paragraphs": [
+            "We offer different types of AI agent development to support focused workflows, connected business operations, and enterprise requirements."
+          ]
         },
         {
-          "key": "cost",
-          "label": "Cost Range",
-          "align": "left",
-          "width": "30%"
+          "heading": "1. Single-Agent Workflows",
+          "paragraphs": [
+            "Single-agent workflows use one AI agent to complete a defined task or manage a series of related steps. They are suitable when a process has a clear purpose and does not need several specialized agents.",
+            "We develop single-agent solutions around your business rules, workflow requirements, and connected systems. These projects can include:"
+          ],
+          "bullets": [
+            "Defining the agent's role, goals, and task boundaries.",
+            "Setting up the steps needed to complete the workflow.",
+            "Connecting the agent with relevant business systems.",
+            "Using LangGraph, LangChain, or AutoGen where appropriate.",
+            "Defining how the agent handles incomplete information or unexpected results."
+          ],
+          "closingParagraphs": [
+            "A focused single-agent solution can be a practical starting point before expanding into more complex agent systems.",
+            "Price: 45K–150K",
+            "Estimated timeline: 12–24 weeks"
+          ]
         },
         {
-          "key": "timeline",
-          "label": "Timeline",
-          "align": "left",
-          "width": "30%"
+          "heading": "2. Multi-Agent Systems",
+          "paragraphs": [
+            "Multi-agent systems use multiple AI agents that work together on a larger process. Each agent can have a defined role, allowing different parts of a workflow to be handled in a coordinated way.",
+            "We develop multi-agent systems for business requirements that involve several tasks, responsibilities, or stages. Development may include:"
+          ],
+          "bullets": [
+            "Defining the responsibilities of individual agents.",
+            "Planning how agents communicate and share task information.",
+            "Coordinating tasks across the agent system.",
+            "Connecting agents with relevant business applications.",
+            "Establishing rules for review, handoffs, and task completion."
+          ],
+          "closingParagraphs": [
+            "The system's design depends on the complexity of the workflow. Not every business process needs multiple agents, so we consider whether a multi-agent approach offers a clear benefit.",
+            "Price: 100K–250K",
+            "Estimated timeline: 18–32 weeks"
+          ]
+        },
+        {
+          "heading": "3. Human-in-the-Loop Agents",
+          "paragraphs": [
+            "Some business tasks require human judgment or approval. Human-in-the-loop agents support these workflows by allowing people to review, approve, or guide actions rather than giving the agent unrestricted control.",
+            "This approach is useful when decisions need additional oversight or when a business wants to keep employees involved in important stages of a process.",
+            "Our development work can include:"
+          ],
+          "bullets": [
+            "Defining where human review is required.",
+            "Creating approval and handoff steps.",
+            "Setting boundaries around agent actions.",
+            "Supporting review of information before an action proceeds.",
+            "Designing workflows that combine agent tasks with human decisions."
+          ],
+          "closingParagraphs": [
+            "Human oversight helps businesses keep control of important decisions while using AI to support the work around them.",
+            "Price: 70K–160K",
+            "Estimated timeline: 14–26 weeks"
+          ]
+        },
+        {
+          "heading": "4. Agents with Persistent Memory",
+          "paragraphs": [
+            "Agents with persistent memory can retain relevant information between interactions or stages of a workflow. This helps an agent use previous context instead of treating every task as a completely separate request.",
+            "We develop memory-enabled agents around the information they need to retain and the way that information should be used.",
+            "Depending on the requirements, development can include:"
+          ],
+          "bullets": [
+            "Defining what information the agent should remember.",
+            "Managing relevant context across tasks or interactions.",
+            "Using stored information to support later workflow steps.",
+            "Setting boundaries around information access and use.",
+            "Considering how memory should be maintained as business needs change."
+          ],
+          "closingParagraphs": [
+            "We also consider information access permissions, retention requirements, and controls for updating or removing stored information.",
+            "The purpose is to give an agent useful continuity while keeping its access to information aligned with the intended workflow. Where an agent needs to retrieve information from business documents or knowledge sources, our [RAG development service](https://clickmastersartificialintelligencecompany.com/rag-development-services) may also be relevant.",
+            "Price: 80K–180K",
+            "Estimated timeline: 16–28 weeks"
+          ]
+        },
+        {
+          "heading": "5. Enterprise Agent Platforms",
+          "paragraphs": [
+            "Enterprise agent platforms support organizations that need to develop and coordinate AI agents across broader business operations. They can bring different agent workflows together while supporting connections with existing enterprise systems.",
+            "We develop enterprise agent platforms based on the organization's requirements, systems, and operational needs. This may involve:"
+          ],
+          "bullets": [
+            "Designing the structure of the agent platform.",
+            "Coordinating multiple agent workflows.",
+            "Connecting with Salesforce, SAP, and ServiceNow.",
+            "Supporting integrations with CRM and ERP systems.",
+            "Defining how agents interact with business processes.",
+            "Considering oversight and security requirements across the platform."
+          ],
+          "closingParagraphs": [
+            "The platform's scope depends on the number of workflows, integrations, and agent responsibilities involved.",
+            "Price: 200K–500K+",
+            "Estimated timeline: 24–40 weeks"
+          ]
+        },
+        {
+          "heading": "6. Agent Security and Red Teaming",
+          "paragraphs": [
+            "AI agents can introduce risks when they access business information or interact with connected systems. Agent security and red teaming help identify weaknesses and assess how an agent behaves under challenging or unexpected conditions.",
+            "We provide security-focused work to examine agent behavior and identify potential risks. This can include:"
+          ],
+          "bullets": [
+            "Reviewing agent instructions and boundaries.",
+            "Testing how agents respond to adversarial inputs.",
+            "Assessing potential weaknesses in agent workflows.",
+            "Examining how agents handle unexpected situations.",
+            "Identifying risks that may need changes to the agent's design or controls."
+          ],
+          "closingParagraphs": [
+            "The aim is to help businesses understand potential weaknesses before relying on an agent in important workflows.",
+            "Price: 30K–70K",
+            "Estimated timeline: 6–14 weeks"
+          ]
         }
-      ],
-      "rows": [
-        {
-          "id": "single-small",
-          "cells": {
-            "agent": "Single agent, 3–5 tools, defined scope",
-            "cost": "$45,000 – $90,000",
-            "timeline": "12–20 weeks"
-          },
-          "highlighted": true,
-          "badge": "Most common"
-        },
-        {
-          "id": "single-large",
-          "cells": {
-            "agent": "Single agent, 8+ tools, complex workflows",
-            "cost": "$70,000 – $150,000",
-            "timeline": "14–24 weeks"
-          }
-        },
-        {
-          "id": "multi-agent",
-          "cells": {
-            "agent": "Multi-agent system (supervisor + specialists)",
-            "cost": "$100,000 – $250,000",
-            "timeline": "18–32 weeks"
-          }
-        },
-        {
-          "id": "hitl",
-          "cells": {
-            "agent": "Human-in-the-loop agent with approval gates",
-            "cost": "$70,000 – $160,000",
-            "timeline": "14–26 weeks"
-          }
-        },
-        {
-          "id": "memory",
-          "cells": {
-            "agent": "Long-running agent with persistent memory",
-            "cost": "$80,000 – $180,000",
-            "timeline": "16–28 weeks"
-          }
-        },
-        {
-          "id": "platform",
-          "cells": {
-            "agent": "Enterprise agent platform (multi-workflow)",
-            "cost": "$200,000 – $500,000+",
-            "timeline": "24–40 weeks"
-          }
-        },
-        {
-          "id": "security",
-          "cells": {
-            "agent": "Agent security and red team assessment",
-            "cost": "$30,000 – $70,000",
-            "timeline": "6–14 weeks"
-          }
-        }
-      ],
-      "note": "Ranges reflect ClickMasters' fixed-price project fees. LLM API, tool API and infrastructure costs are separate and modeled during discovery.",
-      "cta": {
-        "label": "See the full AI agent cost breakdown",
-        "href": "/ai-agent-development-cost/"
-      }
+      ]
     },
     {
-      "id": "delivery-process",
-      "type": "process",
-      "eyebrow": "How We Deliver",
-      "title": "From workflow definition to a tested production agent",
+      "id": "why-choose-clickmasters-ai",
+      "type": "rich-text",
+      "title": "Why Choose Clickmasters AI?",
+      "tone": "surface",
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "heading": "Development Based on Your Business Requirements",
+          "paragraphs": [
+            "An AI agent should solve a real business problem. We consider the task, workflow, and expected outcome before deciding which development approach is suitable."
+          ]
+        },
+        {
+          "heading": "A Choice of Agent Architectures",
+          "paragraphs": [
+            "Some processes need one agent. Others may benefit from several agents working together. We develop single-agent workflows, multi-agent systems, and enterprise agent platforms based on the project's needs."
+          ]
+        },
+        {
+          "heading": "Human Oversight Where It Matters",
+          "paragraphs": [
+            "Not every action should happen without review. Human-in-the-loop development supports approval and intervention at the stages where people need to remain involved."
+          ]
+        },
+        {
+          "heading": "Experience with Established Agent Frameworks",
+          "paragraphs": [
+            "We work with established agent development frameworks such as LangGraph, LangChain, and AutoGen. These frameworks can support different approaches to building and coordinating AI agents. The appropriate choice depends on the project requirements."
+          ]
+        },
+        {
+          "heading": "Integration with Business Systems",
+          "paragraphs": [
+            "Agents are more useful when they can work with relevant business information and applications. We can integrate AI agents with business platforms such as Salesforce, SAP, and ServiceNow, as well as other CRM and ERP systems, depending on the available interfaces and project requirements."
+          ]
+        },
+        {
+          "heading": "Security as Part of Agent Development",
+          "paragraphs": [
+            "Agent behavior and access need careful consideration. Our agent security and red teaming service helps identify weaknesses and assess how an agent responds to challenging inputs."
+          ]
+        },
+        {
+          "heading": "Clear Project Scope and Ownership",
+          "paragraphs": [
+            "We define the development requirements around the agreed project scope. You own the software we build for you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-agent-development-process",
+      "type": "rich-text",
+      "title": "Our AI Agent Development Process",
       "tone": "default",
-      "width": "wide",
-      "animation": "stagger",
-      "variant": "vertical-timeline",
-      "steps": [
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "number": "01",
-          "title": "Scoping and tool inventory",
-          "description": "We define the workflow, the tools and permissions the agent needs, which actions require approval, and the success criteria.",
-          "deliverables": [
-            "Workflow and tool specification",
-            "Fixed-price proposal"
+          "paragraphs": [
+            "A clear development process helps keep the project focused on the business problem and the expected result."
           ]
         },
         {
-          "number": "02",
-          "title": "Task-completion test suite",
-          "description": "We build a set of representative tasks with defined success criteria before the agent is built, so progress is measured objectively.",
-          "deliverables": [
-            "Test suite and success criteria"
+          "heading": "1. Requirements and Workflow Discovery",
+          "paragraphs": [
+            "We discuss the business problem, the tasks you want the agent to handle, and the systems involved. This helps establish whether a single-agent workflow, multi-agent system, or another solution is the right fit for your requirements."
           ]
         },
         {
-          "number": "03",
-          "title": "Build and harden",
-          "description": "Orchestration, tool wrappers, error recovery, approval gates and prompt-injection defenses, evaluated against the test suite throughout.",
-          "deliverables": [
-            "Production agent",
-            "Security assessment results"
+          "heading": "2. Solution Design",
+          "paragraphs": [
+            "We plan the agent's responsibilities, workflow, system connections, and level of human oversight. We also consider the appropriate framework, such as LangGraph, LangChain, or AutoGen."
           ]
         },
         {
-          "number": "04",
-          "title": "Launch and monitor",
-          "description": "Staged rollout with per-step tracing, cost monitoring and alerting, plus documentation and handover.",
-          "deliverables": [
-            "Monitoring dashboards",
-            "Runbooks and IP transfer"
+          "heading": "3. Agent Development",
+          "paragraphs": [
+            "We build the agreed agent solution around the defined requirements. This may involve developing individual workflows, coordinating multiple agents, adding persistent memory, or creating an enterprise agent platform."
+          ]
+        },
+        {
+          "heading": "4. Integration",
+          "paragraphs": [
+            "Where required, we connect the agent solution with supported business systems, including Salesforce, SAP, ServiceNow, CRM, and ERP systems."
+          ]
+        },
+        {
+          "heading": "5. Testing and Security Review",
+          "paragraphs": [
+            "We assess whether the solution behaves as intended and handles relevant workflow conditions. Where included in the agreed scope, agent security and red teaming can help identify weaknesses and areas that need attention."
+          ]
+        },
+        {
+          "heading": "6. Review and Delivery",
+          "paragraphs": [
+            "We review the completed work against the agreed requirements, discuss the results with you, and deliver the software within the project scope."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-agent-development-cost",
+      "type": "rich-text",
+      "title": "AI Agent Development Cost and Timelines",
+      "tone": "surface",
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "paragraphs": [
+            "The cost of AI agent development depends on the type of solution, workflow complexity, integrations, and project requirements. The following are our project price ranges and estimated timelines."
+          ],
+          "bullets": [
+            "Single-Agent Workflows: 45K–150K, 12–24 weeks",
+            "Multi-Agent Systems: 100K–250K, 18–32 weeks",
+            "Human-in-the-Loop Agents: 70K–160K, 14–26 weeks",
+            "Agents with Persistent Memory: 80K–180K, 16–28 weeks",
+            "Enterprise Agent Platforms: 200K–500K+, 24–40 weeks",
+            "Agent Security and Red Teaming: 30K–70K, 6–14 weeks"
+          ],
+          "closingParagraphs": [
+            "These ranges help with early project planning. The final scope, price, and delivery schedule depend on the requirements agreed upon for your project."
           ]
         }
       ]
@@ -313,80 +368,45 @@
     {
       "id": "ai-agent-faqs",
       "type": "faq",
-      "eyebrow": "Frequently Asked",
-      "title": "Questions about AI agent development",
+      "title": "Frequently Asked Questions",
       "tone": "default",
       "width": "content",
       "animation": "fade-up",
       "variant": "indexed",
       "items": [
         {
-          "question": "What's the minimum budget for a useful AI agent?",
-          "answer": "$45,000 for a single agent with a defined tool set and well-scoped workflow. Simpler automation workflows that don't need adaptive decision-making are achievable for $15,000–$30,000."
+          "question": "What are AI agent development services?",
+          "answer": "AI agent development services involve designing and building software agents that can handle defined tasks, work through workflows, and interact with connected business systems. The solution may use one agent or multiple agents, depending on the work involved."
         },
         {
-          "question": "How long does AI agent development take?",
-          "answer": "12–40 weeks depending on complexity. Single-agent: 12–24 weeks. Multi-agent enterprise platform: 24–40 weeks."
+          "question": "What is the difference between an AI agent and a chatbot?",
+          "answer": "A chatbot mainly focuses on responding to user messages. An AI agent can also work through a defined task, use connected systems, and complete multiple workflow steps. The level of action depends on its design and permissions."
         },
         {
-          "question": "What frameworks do you use?",
-          "answer": "LangGraph for stateful multi-step agents, LangChain agents, AutoGen for multi-agent coordination, and custom orchestration where specific reliability requirements call for it. Framework choice follows the agent's complexity."
+          "question": "How much does custom AI agent development cost?",
+          "answer": "Our AI agent development project ranges from $45K for single-agent workflows. More complex solutions, such as multi-agent systems and enterprise platforms, can cost 100K–500K+. Agent security and red teaming are priced separately, starting at $30K. The final cost depends on the solution type, complexity, integrations, and agreed project scope."
         },
         {
-          "question": "Can you build an agent that works with Salesforce, SAP or ServiceNow?",
-          "answer": "Yes — CRM and ERP integration is one of the most common agent tool types. We scope the specific API capabilities needed during discovery."
+          "question": "How long does it take to develop an AI agent?",
+          "answer": "AI agent development timelines typically range from 12 to 40 weeks, depending on the solution type and project scope. Single-agent workflows may take 12–24 weeks, while enterprise agent platforms may take 24–40 weeks. Agent security and red teaming projects have separate estimated timelines of 6–14 weeks."
         },
         {
-          "question": "How do you test that an agent works before deployment?",
-          "answer": "With a task-completion test suite: representative tasks with defined success criteria, evaluated for end-to-end completion rate, step accuracy, error handling and prompt-injection resistance."
+          "question": "Can AI agents integrate with Salesforce, SAP, and ServiceNow?",
+          "answer": "Yes. We can integrate AI agents with platforms such as Salesforce, SAP, and ServiceNow, as well as other CRM and ERP systems, depending on the available APIs, access permissions, and project requirements."
         },
         {
-          "question": "What's the difference between a single agent and a multi-agent system?",
-          "answer": "A single agent performs all tasks with its own tool set. A multi-agent system uses a supervisor agent that decomposes tasks and delegates to specialist agents. Multi-agent systems cost 2–3x more but handle significantly more complex work."
+          "question": "What frameworks do you use for AI agent development?",
+          "answer": "We work with LangGraph, LangChain, and AutoGen. The right choice depends on the agent architecture, workflow, and technical requirements of the project."
+        },
+        {
+          "question": "Can AI agents include human approval, oversight, and memory?",
+          "answer": "Yes. We offer human-in-the-loop agents and agents with persistent memory. Human-in-the-loop workflows can include review and approval stages so people remain involved in decisions that require human judgment. Persistent memory allows agents to retain relevant information across interactions or workflow stages, based on the memory requirements defined for the project."
+        },
+        {
+          "question": "Who owns the AI agent and its source code?",
+          "answer": "You own the software we build for you."
         }
       ]
-    },
-    {
-      "id": "consultation",
-      "type": "cta",
-      "eyebrow": "Start With a Free Scoping Session",
-      "heading": "Scope your first production AI agent",
-      "text": "Describe the workflow you want an agent to handle and the systems it must touch. An engineer will reply within one business day with an architecture outline and a budget range.",
-      "tone": "contrast",
-      "width": "wide",
-      "animation": "fade-scale",
-      "primaryCta": {
-        "label": "Get Your Free Agent Scoping Session",
-        "href": "/contact/"
-      },
-      "secondaryCta": {
-        "label": "Email the Engineering Team",
-        "href": "mailto:hello@clickmastersartificialintelligencecompany.com"
-      },
-      "contactEmail": "hello@clickmastersartificialintelligencecompany.com",
-      "variant": "orbital"
-    }
-  ],
-  "relatedPages": [
-    {
-      "title": "AI Agent Development Cost",
-      "description": "Detailed pricing by agent type and complexity.",
-      "href": "/ai-agent-development-cost/"
-    },
-    {
-      "title": "AI Automation Services",
-      "description": "Fixed-path automation for document and ticket workflows.",
-      "href": "/ai-automation-services/"
-    },
-    {
-      "title": "LLM Development Company",
-      "description": "Production LLM integration, RAG and fine-tuning.",
-      "href": "/llm-development-company/"
-    },
-    {
-      "title": "Agentic AI Workflow Glossary Entry",
-      "description": "How AI agents carry out multi-step workflows.",
-      "href": "/glossary/agentic-ai-workflow/"
     }
   ]
 }

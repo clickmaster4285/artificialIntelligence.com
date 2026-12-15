@@ -34,6 +34,7 @@ import {
   StaggerItem,
 } from "../shared/MotionReveal";
 
+import { InlineText } from "../shared/InlineText";
 import { SectionHeading } from "../shared/SectionHeading";
 
 /* =========================================================
@@ -52,6 +53,45 @@ interface EditorialBlockProps {
 }
 
 /* =========================================================
+   BLOCK NUMBERING
+========================================================= */
+
+/**
+ * When a section mixes untitled lead-in blocks with titled
+ * blocks, only the titled blocks are numbered (index -1 hides
+ * the number). Otherwise every block is numbered in order.
+ */
+function getBlockNumbering(
+  blocks: RichTextBlock[],
+  blockIndex: number,
+): { index: number; total: number } {
+  const headedCount = blocks.filter(
+    (block) => block.heading,
+  ).length;
+
+  if (
+    headedCount === 0 ||
+    headedCount === blocks.length
+  ) {
+    return {
+      index: blockIndex,
+      total: blocks.length,
+    };
+  }
+
+  if (!blocks[blockIndex].heading) {
+    return { index: -1, total: headedCount };
+  }
+
+  return {
+    index: blocks
+      .slice(0, blockIndex)
+      .filter((block) => block.heading).length,
+    total: headedCount,
+  };
+}
+
+/* =========================================================
    EDITORIAL BLOCK
 ========================================================= */
 
@@ -64,6 +104,8 @@ function EditorialBlock({
     useRef<HTMLElement>(null);
 
   const reduceMotion = useReducedMotion();
+
+  const isNumbered = index >= 0;
 
   const { scrollYProgress } = useScroll({
     target: blockRef,
@@ -128,7 +170,14 @@ function EditorialBlock({
         )}
       >
         {/* Block index */}
-        <div>
+        <div
+          className={cn(
+            isNumbered
+              ? undefined
+              : "hidden xl:block",
+          )}
+        >
+          {isNumbered && (
           <span
             className={cn(
               "inline-flex",
@@ -152,6 +201,7 @@ function EditorialBlock({
               )}
             />
           </span>
+          )}
         </div>
 
         <div>
@@ -187,7 +237,7 @@ function EditorialBlock({
                         "mt-6",
                 )}
               >
-                {paragraph}
+                <InlineText text={paragraph} />
               </p>
             ),
           )}
@@ -241,13 +291,32 @@ function EditorialBlock({
                           />
                         </span>
 
-                        {bullet}
+                        <span>
+                          <InlineText text={bullet} />
+                        </span>
                       </div>
                     </StaggerItem>
                   ),
                 )}
               </StaggerContainer>
             )}
+
+          {block.closingParagraphs?.map(
+            (paragraph, paragraphIndex) => (
+              <p
+                key={`closing-${paragraph.slice(0, 30)}-${paragraphIndex}`}
+                className={cn(
+                  "mt-6 max-w-3xl",
+                  "text-base",
+                  "leading-[1.9]",
+                  "text-white/48",
+                  "sm:text-lg",
+                )}
+              >
+                <InlineText text={paragraph} />
+              </p>
+            ),
+          )}
 
           {block.quote && (
             <MotionReveal
@@ -361,6 +430,7 @@ function EditorialBlock({
       </div>
 
       {/* Current block indicator */}
+      {isNumbered && (
       <span
         aria-hidden="true"
         className={cn(
@@ -383,6 +453,7 @@ function EditorialBlock({
           "0",
         )}
       </span>
+      )}
     </motion.article>
   );
 }
@@ -469,7 +540,7 @@ function TwoColumnBlocks({
                       : "",
                   )}
                 >
-                  {paragraph}
+                  <InlineText text={paragraph} />
                 </p>
               ),
             )}
@@ -506,12 +577,30 @@ function TwoColumnBlocks({
                           />
                         </span>
 
-                        {bullet}
+                        <span>
+                          <InlineText text={bullet} />
+                        </span>
                       </li>
                     ),
                   )}
                 </ul>
               )}
+
+            {block.closingParagraphs?.map(
+              (paragraph, paragraphIndex) => (
+                <p
+                  key={`closing-${paragraph.slice(0, 25)}-${paragraphIndex}`}
+                  className={cn(
+                    "mt-5",
+                    "text-sm",
+                    "leading-[1.85]",
+                    "text-white/45",
+                  )}
+                >
+                  <InlineText text={paragraph} />
+                </p>
+              ),
+            )}
 
             <div
               aria-hidden="true"
@@ -724,16 +813,24 @@ export function NeuralRichTextSection({
             {/* Editorial content */}
             <div>
               {section.blocks.map(
-                (block, index) => (
-                  <EditorialBlock
-                    key={`${section.id}-${block.heading}-${index}`}
-                    block={block}
-                    index={index}
-                    totalBlocks={
-                      section.blocks.length
-                    }
-                  />
-                ),
+                (block, index) => {
+                  const numbering =
+                    getBlockNumbering(
+                      section.blocks,
+                      index,
+                    );
+
+                  return (
+                    <EditorialBlock
+                      key={`${section.id}-${block.heading}-${index}`}
+                      block={block}
+                      index={numbering.index}
+                      totalBlocks={
+                        numbering.total
+                      }
+                    />
+                  );
+                },
               )}
             </div>
           </div>
