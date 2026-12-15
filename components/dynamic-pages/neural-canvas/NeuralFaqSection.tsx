@@ -235,6 +235,7 @@ function FaqAccordionItem({
                 <p
                   className={cn(
                     "max-w-3xl",
+                    "whitespace-pre-line",
                     "text-sm",
                     "leading-[1.7]",
                     "text-white/55",
