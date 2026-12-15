@@ -23,6 +23,8 @@ import type { PageLink } from "@/types/dynamic-page";
 
 import { cn } from "@/lib/utils";
 
+import { isOwnSiteHref } from "./InlineText";
+
 /* =========================================================
    TYPES
 ========================================================= */
@@ -188,9 +190,7 @@ export function MagneticButton({
   };
 
   const isExternal =
-    link.external ||
-    link.href.startsWith("http://") ||
-    link.href.startsWith("https://");
+    link.external || !isOwnSiteHref(link.href);
 
   const ArrowIcon = isExternal
     ? ArrowUpRight

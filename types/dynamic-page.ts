@@ -190,6 +190,12 @@ export interface RichTextBlock {
   heading?: string;
   paragraphs: string[];
   bullets?: string[];
+
+  /**
+   * Paragraphs rendered after the bullet list.
+   */
+  closingParagraphs?: string[];
+
   quote?: string;
   links?: PageLink[];
 }
