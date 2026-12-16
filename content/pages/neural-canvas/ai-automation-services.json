@@ -2,8 +2,8 @@
   "slug": "ai-automation-services",
   "status": "published",
   "seo": {
-    "title": "AI Automation Services | ClickMasters AI",
-    "description": "AI automation services for document processing, ticket triage, AP automation and agent workflows, integrated with your ERP and CRM. From $15K, fixed-price.",
+    "title": "AI Automation Services for US Businesses | ClickMasters",
+    "description": "ClickMasters builds custom AI automation solutions for US businesses, including document processing, invoice automation, email triage, and business workflows.",
     "canonical": "/ai-automation-services/",
     "primaryKeyword": "ai automation services",
     "secondaryKeywords": [
@@ -18,7 +18,7 @@
   },
   "schema": {
     "service": true,
-    "organization": true,
+    "organization": false,
     "breadcrumbs": true,
     "faq": true
   },
@@ -32,20 +32,13 @@
     "customCursor": true
   },
   "hero": {
-    "eyebrow": "Automation That Handles Real Exceptions",
-    "title": "AI Automation Services",
-    "highlightedText": "From $15K",
-    "description": "ClickMasters automates the document-heavy, judgment-heavy work that traditional rules-based automation cannot handle — reading invoices and contracts, triaging emails and tickets, generating reports and orchestrating multi-step processes across your systems. Every automation includes confidence thresholds, exception routing and human review, so your team stays in control of the cases that need it.",
+    "title": "AI Automation Services for Smarter Business Operations",
+    "description": "ClickMasters provides custom AI automation services that help US businesses reduce manual work, process information faster, and connect everyday operations. We build automation for document processing, invoice handling, email and ticket triage, reporting, and multi-step workflows.\n\nOur solutions combine AI with business rules, APIs, and human review where needed. They work with your existing systems and are designed around your processes, data, and operational requirements.\n\nWhether you need to automate one document-heavy task or connect several departments, we can help you assess the opportunity and develop a practical solution.\n\nDiscuss your automation project:",
     "primaryCta": {
-      "label": "Get a Free Automation Assessment",
-      "href": "#consultation",
-      "ariaLabel": "Get a free AI automation assessment with 24-hour response"
+      "label": "Contact",
+      "href": "https://clickmastersartificialintelligencecompany.com/contact"
     },
-    "secondaryCta": {
-      "label": "See What We Automate",
-      "href": "#capabilities"
-    },
-    "trustText": "Fixed-price · Full IP ownership · Integrates with your ERP, CRM and helpdesk",
+    "trustText": "Email: hello@clickmastersartificialintelligencecompany.com · Call: +1 325 202 4074",
     "visual": {
       "type": "neural-sphere",
       "label": "AI automation stack",
@@ -60,269 +53,363 @@
   },
   "sections": [
     {
-      "id": "capabilities",
-      "type": "feature-grid",
-      "eyebrow": "What We Automate",
-      "title": "AI automation for the workflows rules engines cannot handle",
-      "description": "Unstructured inputs, variable formats and decisions that need context — the work that still lands on people's desks after RPA.",
+      "id": "custom-ai-automation-services",
+      "type": "rich-text",
+      "title": "Custom AI Automation Services for Business Workflows",
       "tone": "default",
-      "width": "wide",
-      "animation": "stagger",
-      "variant": "bento",
-      "columns": 2,
-      "items": [
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "title": "Document Extraction and Processing",
-          "description": "Invoices, purchase orders, claims, applications and forms read by OCR and LLM extraction, validated against business rules and written to your systems of record.",
-          "icon": "layers",
-          "label": "Document AI",
-          "metric": "$15K–$55K · 6–14 weeks",
-          "link": {
-            "label": "What is intelligent document processing?",
-            "href": "/glossary/document-intelligence-idp/"
-          }
-        },
-        {
-          "title": "Email and Ticket Triage",
-          "description": "Inbound email and support tickets classified, prioritized, enriched and routed — with draft responses for agents and automatic resolution of routine requests.",
-          "icon": "bot",
-          "label": "Triage",
-          "metric": "$20K–$50K · 8–14 weeks"
-        },
-        {
-          "title": "Contract and Compliance Screening",
-          "description": "Key-term extraction, risk flagging and policy matching across contracts and compliance documents, with exception workflows for legal and compliance reviewers.",
-          "icon": "shield",
-          "label": "Risk",
-          "metric": "$30K–$85K · 10–18 weeks"
-        },
-        {
-          "title": "Report and Document Generation",
-          "description": "Recurring reports, summaries and customer communications generated from your data with approval workflows before anything is sent.",
-          "icon": "sparkles",
-          "label": "Generation",
-          "metric": "$20K–$55K · 8–14 weeks"
-        },
-        {
-          "title": "Multi-Step Agent Workflows",
-          "description": "AI agents that plan and execute multi-step processes across several systems via APIs, with explicit permissions, audit logs and human approval gates.",
-          "icon": "workflow",
-          "label": "Agents",
-          "metric": "$50K–$150K · 12–22 weeks",
-          "link": {
-            "label": "What is an agentic AI workflow?",
-            "href": "/glossary/agentic-ai-workflow/"
-          }
-        },
-        {
-          "title": "Enterprise Automation Platforms",
-          "description": "A shared automation platform — orchestration, connectors, monitoring and governance — that lets you roll out many workflows across departments.",
-          "icon": "network",
-          "label": "Platform",
-          "metric": "$120K–$400K · 18–36 weeks"
+          "paragraphs": [
+            "AI automation can help when a process involves large amounts of information, inconsistent documents, or language-based requests or decisions that fixed rules cannot handle alone. ClickMasters develops AI workflow automation that combines intelligent processing with clear business rules and controlled actions.",
+            "We focus on the work your team needs to complete, the applications involved, and the checks required before an automated task can move forward. This helps businesses improve processes without automatically replacing their existing software or removing people from important decisions.",
+            "Our AI automation solutions can support individual tasks or connected workflows across business systems."
+          ]
         }
       ]
     },
     {
-      "id": "automation-principles",
+      "id": "about-clickmasters",
       "type": "rich-text",
-      "eyebrow": "How We Engineer It",
-      "title": "Automation that is safe to trust with real operations",
+      "title": "About ClickMasters",
+      "tone": "surface",
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "paragraphs": [
+            "ClickMasters is a software development company with experience building digital solutions for businesses. We bring software engineering and AI development together to address practical operational problems.",
+            "Our experience includes:"
+          ],
+          "bullets": [
+            "200+ projects delivered",
+            "50+ clients served",
+            "10+ years of experience",
+            "12+ industries served"
+          ],
+          "closingParagraphs": [
+            "We use this experience to understand business requirements, assess technical needs, and develop software around the way each organization works."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-automation-services",
+      "type": "rich-text",
+      "title": "Our AI Automation Services",
+      "tone": "default",
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "paragraphs": [
+            "We develop custom AI automation for information-heavy tasks, repetitive operations, and workflows that involve several business applications."
+          ]
+        },
+        {
+          "heading": "1. Document Extraction and Processing",
+          "paragraphs": [
+            "Automate the handling of invoices, purchase orders, claims, applications, and other business documents. AI-powered document processing can extract information from different formats and prepare it for review or use in your systems.",
+            "Depending on the workflow, this can include:"
+          ],
+          "bullets": [
+            "OCR to read scanned documents and images.",
+            "AI extraction of names, dates, amounts, and other required fields.",
+            "Document classification and information structuring.",
+            "Validation against business rules and existing records.",
+            "Duplicate and missing-information checks.",
+            "Routing of uncertain or incomplete documents for human review.",
+            "Sending approved information to connected business systems."
+          ],
+          "closingParagraphs": [
+            "This can reduce repetitive data entry while keeping validation and review steps in place.",
+            "Related service: [RAG development services](https://clickmastersartificialintelligencecompany.com/rag-development-services)"
+          ]
+        },
+        {
+          "heading": "2. Invoice and Accounts Payable Automation",
+          "paragraphs": [
+            "Invoice processing often involves manual data entry, purchase order checks, approval requests, and updates across accounting systems. We can develop workflows that automate suitable steps while keeping financial controls in place.",
+            "A solution can include:"
+          ],
+          "bullets": [
+            "Invoice data extraction and classification.",
+            "Supplier and purchase order matching.",
+            "Duplicate invoice checks.",
+            "Total and required-field validation.",
+            "Approval routing based on business rules.",
+            "Exception handling for mismatched or incomplete records.",
+            "Transfer of approved information to accounting or ERP systems."
+          ],
+          "closingParagraphs": [
+            "Your team retains the approval authority required by your business process."
+          ]
+        },
+        {
+          "heading": "3. Email and Ticket Triage Automation",
+          "paragraphs": [
+            "High volumes of incoming emails and support tickets can make it difficult to identify priorities and route requests quickly. AI automation can interpret incoming messages and help direct them to the right team.",
+            "Depending on your requirements, we can build workflows for:"
+          ],
+          "bullets": [
+            "Email and ticket classification.",
+            "Priority and urgency detection.",
+            "Request identification and information extraction.",
+            "Assignment to the correct department or queue.",
+            "Draft responses for employee review.",
+            "Automatic handling of approved routine requests.",
+            "Escalation of sensitive, unclear, or unusual cases."
+          ],
+          "closingParagraphs": [
+            "This helps teams manage incoming requests without treating every message as an identical task."
+          ]
+        },
+        {
+          "heading": "4. Contract and Compliance Document Screening",
+          "paragraphs": [
+            "Contracts and policy documents often contain information that employees must locate, compare, and review. AI can help identify relevant terms and flag content that needs further attention.",
+            "A custom workflow may include:"
+          ],
+          "bullets": [
+            "Extraction of key dates, clauses, and obligations.",
+            "Identification of specified terms and missing information.",
+            "Comparison against defined business policies.",
+            "Risk flagging based on agreed rules.",
+            "Routing of exceptions to legal or compliance reviewers.",
+            "Records of extracted information and review actions."
+          ],
+          "closingParagraphs": [
+            "AI-assisted screening supports the review process; it does not replace qualified legal or compliance decisions."
+          ]
+        },
+        {
+          "heading": "5. Report and Document Generation",
+          "paragraphs": [
+            "Many businesses spend time collecting information from different sources and preparing recurring reports, summaries, and customer communications. We can automate suitable preparation steps using approved business data.",
+            "This can include:"
+          ],
+          "bullets": [
+            "Collecting information from connected systems.",
+            "Organizing and summarizing business data.",
+            "Generating recurring reports and documents.",
+            "Applying approved templates and business rules.",
+            "Sending drafts through review and approval workflows.",
+            "Recording completed actions and document versions."
+          ],
+          "closingParagraphs": [
+            "Approval controls can be included before reports or communications are distributed."
+          ]
+        },
+        {
+          "heading": "6. Multi-Step AI Workflow Automation",
+          "paragraphs": [
+            "Some processes involve several tasks, applications, and decisions. We develop connected workflows that coordinate these steps and use AI where information needs to be interpreted.",
+            "Depending on the process, a solution can include:"
+          ],
+          "bullets": [
+            "Workflow triggers and conditional steps.",
+            "AI agents for bounded tasks that require contextual decisions.",
+            "API connections between business applications.",
+            "Defined permissions for automated actions.",
+            "Human approval gates for sensitive operations.",
+            "Exception routing, retries, and error handling.",
+            "Execution records and audit logs."
+          ],
+          "closingParagraphs": [
+            "Not every process needs an AI agent. We assess whether rules, APIs, AI, or a combination of these is the most suitable approach.",
+            "For projects focused on developing AI agents, see our [AI agent development services](https://clickmastersartificialintelligencecompany.com/ai-agent-development-company)"
+          ]
+        },
+        {
+          "heading": "7. Enterprise Automation Platforms",
+          "paragraphs": [
+            "Businesses planning automation across several departments may need shared workflow management, integrations, and operational controls. We can scope custom automation platforms around those requirements.",
+            "A platform may include:"
+          ],
+          "bullets": [
+            "Central workflow orchestration.",
+            "Reusable integrations and connectors.",
+            "Department-level workflow management.",
+            "User permissions and approval controls.",
+            "Monitoring and execution records.",
+            "Exception management and reporting.",
+            "Support for additional workflows as requirements grow."
+          ],
+          "closingParagraphs": [
+            "The architecture and scope depend on the number of processes, connected systems, deployment requirements, and governance needs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-choose-clickmasters",
+      "type": "rich-text",
+      "title": "Why Choose ClickMasters?",
       "tone": "surface",
       "width": "content",
       "animation": "mask-reveal",
       "layout": "sticky-heading",
       "blocks": [
         {
-          "heading": "Confidence thresholds and exception routing",
+          "heading": "Automation Based on Your Actual Processes",
           "paragraphs": [
-            "Every extraction or decision carries a confidence score. High-confidence items flow straight through; low-confidence items and policy exceptions are routed to a reviewer with the evidence highlighted. Thresholds are tuned with your team against measured error rates."
+            "We consider how work is currently completed before recommending a solution. This helps identify suitable tasks, unnecessary steps, data requirements, and processes that may need improvement before automation."
           ]
         },
         {
-          "heading": "Integration is most of the work",
+          "heading": "Integration With Existing Business Systems",
           "paragraphs": [
-            "The AI model is rarely the hardest part. Reliable automation depends on robust connectors to ERP, CRM, email, document stores and legacy systems — with retries, idempotency and rollback for write operations. We scope integrations explicitly so there are no surprises."
+            "Automation is useful when it works with the tools your team already relies on. We plan connections to relevant ERP, CRM, helpdesk, email, document storage, and legacy applications, subject to their available integration methods."
           ]
         },
         {
-          "heading": "Measured, auditable results",
+          "heading": "Human Review Where It Matters",
           "paragraphs": [
-            "We baseline the current process — volume, handling time, error rate — before building, then report straight-through-processing rate, accuracy and time saved after launch. Every automated action is logged for audit."
+            "AI outputs can be incomplete or incorrect. We can include validation, confidence thresholds, exception routing, and approval steps so employees can review cases that need attention before important actions proceed."
+          ]
+        },
+        {
+          "heading": "Clear Project Scope and Measurable Results",
+          "paragraphs": [
+            "We establish the process baseline and agree on relevant measures before development. Depending on the workflow, these may include processing time, manual handling, error rates, exception rates, and completed transactions."
+          ]
+        },
+        {
+          "heading": "Custom Software Ownership",
+          "paragraphs": [
+            "You own the software we build for you."
+          ]
+        },
+        {
+          "heading": "Practical Communication and Support",
+          "paragraphs": [
+            "You can discuss requirements, review the proposed approach, and provide feedback during development. We also consider the maintenance, integrations, and operating costs that may affect the solution after launch."
           ]
         }
       ]
     },
     {
-      "id": "pricing-reference",
-      "type": "table",
-      "eyebrow": "Transparent Investment",
-      "title": "AI automation pricing reference",
-      "description": "Typical fixed-price ranges by automation type. Integration complexity is the largest cost driver.",
-      "tone": "contrast",
-      "width": "wide",
-      "animation": "horizontal-reveal",
-      "variant": "pricing",
-      "columns": [
+      "id": "ai-automation-development-process",
+      "type": "rich-text",
+      "title": "Our AI Automation Development Process",
+      "tone": "default",
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "key": "automation",
-          "label": "Automation Type",
-          "align": "left",
-          "width": "40%"
+          "heading": "1. Paid Discovery and Requirements",
+          "paragraphs": [
+            "We begin with a paid discovery phase to discuss your business goals, intended users, data sources, and application requirements. If you proceed with development, the discovery fee is adjusted against the project cost.",
+            "We also review the process you want to automate, its current challenges, expected outcomes, and potential exceptions."
+          ]
         },
         {
-          "key": "cost",
-          "label": "Cost Range",
-          "align": "left",
-          "width": "30%"
+          "heading": "2. Workflow and Technical Assessment",
+          "paragraphs": [
+            "We map the existing process and identify its triggers, steps, decision points, and dependencies. We assess data quality, available integrations, access requirements, and whether AI is appropriate for each task."
+          ]
         },
         {
-          "key": "timeline",
-          "label": "Timeline",
-          "align": "left",
-          "width": "30%"
+          "heading": "3. Solution Design",
+          "paragraphs": [
+            "We define the workflow, system architecture, AI components, business rules, and human approval points. You can review the proposed scope, integrations, and expected deliverables before development begins."
+          ]
+        },
+        {
+          "heading": "4. Development and Integration",
+          "paragraphs": [
+            "We build the agreed automation and connect it to the required business systems. This may involve document processing, AI models, APIs, workflow logic, permissions, and error-handling mechanisms."
+          ]
+        },
+        {
+          "heading": "5. Testing and Validation",
+          "paragraphs": [
+            "We test the workflow against representative data, normal operating conditions, and unusual cases. Testing can cover output quality, business-rule validation, integration failures, access controls, and exception routing."
+          ]
+        },
+        {
+          "heading": "6. Deployment and Ongoing Improvement",
+          "paragraphs": [
+            "After approval, we prepare the solution for deployment and handover. We can also discuss ongoing support, monitoring, integration updates, and improvements as your business requirements change."
+          ]
         }
-      ],
-      "rows": [
+      ]
+    },
+    {
+      "id": "related-ai-project-experience",
+      "type": "rich-text",
+      "title": "Related AI Project Experience",
+      "tone": "surface",
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "id": "doc-extraction",
-          "cells": {
-            "automation": "Document extraction (single document type)",
-            "cost": "$15,000 – $40,000",
-            "timeline": "6–12 weeks"
-          }
-        },
-        {
-          "id": "ap-processing",
-          "cells": {
-            "automation": "Invoice / AP processing automation",
-            "cost": "$20,000 – $55,000",
-            "timeline": "8–14 weeks"
-          },
-          "highlighted": true,
-          "badge": "Most common"
-        },
-        {
-          "id": "triage",
-          "cells": {
-            "automation": "Email / ticket triage and routing",
-            "cost": "$20,000 – $50,000",
-            "timeline": "8–14 weeks"
-          }
-        },
-        {
-          "id": "contracts",
-          "cells": {
-            "automation": "Contract processing pipeline",
-            "cost": "$30,000 – $75,000",
-            "timeline": "10–18 weeks"
-          }
-        },
-        {
-          "id": "orchestration",
-          "cells": {
-            "automation": "Multi-step process orchestration",
-            "cost": "$50,000 – $150,000",
-            "timeline": "12–22 weeks"
-          }
-        },
-        {
-          "id": "platform",
-          "cells": {
-            "automation": "Enterprise automation platform",
-            "cost": "$120,000 – $400,000",
-            "timeline": "18–36 weeks"
-          }
+          "heading": "AI Document Intelligence for a UK Law Firm",
+          "paragraphs": [
+            "ClickMasters has delivered an AI document intelligence project for a UK law firm that addressed the time required to process information in legal documents.",
+            "The documented project results included:"
+          ],
+          "bullets": [
+            "Reduced processing time from 3.2 hours to 42 minutes.",
+            "A 78% reduction in the reported processing time.",
+            "Delivered over a 12-week project.",
+            "Completed within a £108,000 budget, below the £120,000 budget."
+          ],
+          "closingParagraphs": [
+            "This is a related document intelligence example, not a claim that every AI automation workflow will achieve the same results. Project outcomes depend on the process, data, requirements, and implementation scope.",
+            "[Project details](https://clickmasterssoftwaredevelopmentcompany.co.uk/case-studies/ai-document-intelligence-law-firm)"
+          ]
         }
-      ],
-      "note": "Ranges reflect ClickMasters' fixed-price project fees. Ongoing document AI, LLM API and hosting costs are separate and modeled during discovery.",
-      "cta": {
-        "label": "See the full AI automation cost breakdown",
-        "href": "/ai-automation-cost/"
-      }
+      ]
     },
     {
       "id": "ai-automation-faqs",
       "type": "faq",
-      "eyebrow": "Frequently Asked",
-      "title": "Questions about AI automation services",
+      "title": "Frequently Asked Questions",
       "tone": "default",
       "width": "content",
       "animation": "fade-up",
       "variant": "indexed",
       "items": [
         {
-          "question": "How is AI automation different from RPA?",
-          "answer": "RPA follows fixed rules and screen steps, so it breaks on unstructured inputs and format changes. AI automation uses models to read documents, understand language and make bounded judgments, which lets it handle variable inputs. The two are often combined: AI interprets the input, and APIs or RPA execute the action."
-        },
-        {
           "question": "How much do AI automation services cost?",
-          "answer": "A focused single-workflow automation typically costs $15,000–$60,000. Multi-step orchestration runs $50,000–$150,000, and enterprise automation platforms $120,000–$400,000. Integration complexity is the biggest variable."
+          "answer": "Our live project price ranges are:\n\n• Document Extraction: 15K–40K\n• Invoice/AP Processing Automation: 20K–55K\n• Email/Ticket Triage: 20K–50K\n• Contract Processing: 30K–75K\n• Multi-Step Process Orchestration: 50K–150K\n• Enterprise Automation Platform: 120K–400K\n\nFinal cost depends on workflow complexity, integrations, and review controls, confirmed after paid discovery. AI API, document processing, and hosting costs are separate."
         },
         {
-          "question": "What happens when the AI is not sure?",
-          "answer": "Low-confidence results and policy exceptions are routed to a human reviewer with the relevant evidence highlighted. Reviewer corrections are logged and can be used to improve the system over time."
+          "question": "How long does AI automation development take?",
+          "answer": "The timeline depends on the number of workflows, integrations, data sources, and testing requirements. The current project estimates range from around 6–14 weeks for some individual workflows to 12–22 weeks for multi-step automation. Larger enterprise platforms may require longer. We confirm the expected schedule after assessing the scope."
         },
         {
-          "question": "Which systems can you integrate with?",
-          "answer": "Common targets include SAP, Oracle and NetSuite ERPs, Salesforce and HubSpot CRMs, Microsoft 365 and Google Workspace, ServiceNow and Zendesk, SharePoint and cloud storage, plus legacy systems via ETL or screen automation where no API exists."
+          "question": "Can AI automation integrate with our existing business software?",
+          "answer": "Yes, where the required systems provide suitable integration methods and access. Depending on the application, connections may use APIs, webhooks, databases, or other supported methods. We assess your ERP, CRM, helpdesk, and other systems during discovery."
         },
         {
-          "question": "How quickly will we see ROI?",
-          "answer": "We baseline the current process before building so ROI is measurable. High-volume workflows such as AP processing or ticket triage are usually the fastest to pay back; we give a project-specific estimate during discovery."
+          "question": "What is the difference between AI automation and RPA?",
+          "answer": "RPA follows defined instructions to perform repetitive tasks, often through software interfaces. AI automation can interpret documents, messages, and other variable information. A solution may combine AI for interpretation with APIs, RPA, and business rules for execution."
         },
         {
-          "question": "Is our data secure?",
-          "answer": "We deploy in your cloud account or on-premise where required, use enterprise model endpoints that do not train on your data, and apply role-based access, encryption and audit logging."
+          "question": "What happens when an AI automation system is unsure or makes a mistake?",
+          "answer": "The workflow can use validation rules, confidence thresholds, and exception routing to identify cases that need review. Employees can check uncertain information or approve sensitive actions. We also test failure scenarios and define how errors are recorded and handled."
+        },
+        {
+          "question": "How do you protect business data in AI automation projects?",
+          "answer": "Security requirements are considered during solution design. Depending on the project, controls may include authentication, restricted permissions, secure integrations, data handling rules, and audit logs. The exact controls depend on the systems, data, and applicable requirements. We do not assume that every project automatically meets a particular compliance certification."
+        },
+        {
+          "question": "Should we build custom AI automation or use an existing platform?",
+          "answer": "An existing platform may be suitable for standard workflows with available connectors and straightforward rules. Custom development may be more appropriate when processes involve unique business logic, legacy systems, complex integrations, or specific ownership requirements. We assess both options before recommending an approach."
+        },
+        {
+          "question": "Do you provide support and maintenance after deployment?",
+          "answer": "Ongoing support can be discussed as part of the project agreement. Depending on the agreed scope, this may cover workflow updates, integration changes, issue resolution, testing, and improvements. Hosting, AI usage, and third-party service costs should also be considered when planning ongoing operations."
         }
       ]
-    },
-    {
-      "id": "consultation",
-      "type": "cta",
-      "eyebrow": "Start With a Free Assessment",
-      "heading": "Identify the workflow worth automating first",
-      "text": "Tell us which process consumes the most manual effort. An engineer will reply within one business day with an assessment of automation potential, approach and budget range.",
-      "tone": "contrast",
-      "width": "wide",
-      "animation": "fade-scale",
-      "primaryCta": {
-        "label": "Get Your Free Automation Assessment",
-        "href": "/contact/"
-      },
-      "secondaryCta": {
-        "label": "Email the Engineering Team",
-        "href": "mailto:hello@clickmastersartificialintelligencecompany.com"
-      },
-      "contactEmail": "hello@clickmastersartificialintelligencecompany.com",
-      "variant": "orbital"
-    }
-  ],
-  "relatedPages": [
-    {
-      "title": "AI Automation Cost",
-      "description": "Detailed pricing by automation type and integration.",
-      "href": "/ai-automation-cost/"
-    },
-    {
-      "title": "AI Agent Development Cost",
-      "description": "What multi-step AI agent systems cost to build.",
-      "href": "/ai-agent-development-cost/"
-    },
-    {
-      "title": "Custom AI Development",
-      "description": "Custom ML, LLM and vision systems built around your data.",
-      "href": "/custom-ai-development/"
-    },
-    {
-      "title": "AI Workflow Automation Glossary Entry",
-      "description": "How AI automates multi-step business workflows.",
-      "href": "/glossary/ai-workflow-automation/"
-    },
-    {
-      "title": "Intelligent Document Processing Glossary Entry",
-      "description": "Extracting structured data from documents with AI.",
-      "href": "/glossary/document-intelligence-idp/"
     }
   ]
 }
