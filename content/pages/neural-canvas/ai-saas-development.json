@@ -2,8 +2,8 @@
   "slug": "ai-saas-development",
   "status": "published",
   "seo": {
-    "title": "AI SaaS Development Services | ClickMasters AI",
-    "description": "ClickMasters AI SaaS development: multi-tenant AI products with data isolation, usage metering, billing and cost controls. MVPs from $40K, fixed-price.",
+    "title": "AI SaaS Development Company in USA | ClickMasters",
+    "description": "ClickMasters is an AI SaaS development company building custom AI-powered SaaS products, multi-tenant platforms, and scalable applications for US businesses.",
     "canonical": "/ai-saas-development/",
     "primaryKeyword": "ai saas development",
     "secondaryKeywords": [
@@ -32,20 +32,14 @@
     "customCursor": true
   },
   "hero": {
-    "eyebrow": "AI-Native Products, Built to Scale",
-    "title": "AI SaaS Development Services",
-    "highlightedText": "MVPs From $40K",
-    "description": "ClickMasters builds AI SaaS products from first MVP to multi-tenant platform — the AI capability your customers pay for, plus the product foundations around it: authentication, tenant data isolation, usage metering, billing, admin tooling and AI cost controls. We engineer for the problems unique to AI SaaS, where inference costs scale with usage and one tenant's data must never surface in another tenant's answers.",
+    "title": "AI SaaS Development Company for US Businesses",
+    "highlightedText": "Build and Scale Your AI SaaS Product",
+    "description": "Turn your AI product idea into a working SaaS platform. ClickMasters provides AI SaaS development services for startups, growing businesses, and enterprises across the United States.\n\nWe build complete AI-powered SaaS products, from early MVPs to advanced platforms. This includes AI features, user accounts, subscriptions, billing, dashboards, integrations, and cloud infrastructure.\n\nWhether you are launching a new AI product or adding AI to an existing SaaS application, we can help you plan, develop, and scale it.\n\nOur AI SaaS development services cover:\n\n- Custom AI SaaS product development\n- AI SaaS MVP development\n- Multi-tenant SaaS architecture\n- Generative AI and LLM integration\n- AI agents and workflow automation\n- RAG and knowledge-based applications\n- AI document processing\n- Subscription and usage-based billing\n- AI API development and integration\n\nHave an AI SaaS idea?\n\nContact our team to discuss your product requirements.",
     "primaryCta": {
-      "label": "Get a Free AI SaaS Consultation",
-      "href": "#consultation",
-      "ariaLabel": "Get a free AI SaaS development consultation with 24-hour response"
+      "label": "Contact our team",
+      "href": "https://clickmastersartificialintelligencecompany.com/contact"
     },
-    "secondaryCta": {
-      "label": "Explore What We Build",
-      "href": "#capabilities"
-    },
-    "trustText": "Fixed-price · Full IP ownership · Founder- and enterprise-friendly",
+    "trustText": "Email: [hello@clickmastersartificialintelligencecompany.com](mailto:hello@clickmastersartificialintelligencecompany.com) · Phone: [+1 325 202 4074](tel:+13252024074)",
     "visual": {
       "type": "neural-sphere",
       "label": "AI SaaS stack",
@@ -60,261 +54,351 @@
   },
   "sections": [
     {
-      "id": "capabilities",
-      "type": "feature-grid",
-      "eyebrow": "What We Build",
-      "title": "AI SaaS products, from MVP to enterprise platform",
-      "description": "We build the AI core and the SaaS foundations together, so the product is ready for real customers — not just a demo.",
-      "tone": "default",
-      "width": "wide",
-      "animation": "stagger",
-      "variant": "bento",
-      "columns": 2,
-      "items": [
+      "id": "about-ai-saas-development-company",
+      "type": "rich-text",
+      "title": "About Our AI SaaS Development Company",
+      "tone": "surface",
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "title": "AI SaaS MVPs",
-          "description": "One core AI feature with authentication, basic multi-tenancy, subscription billing and an admin console — enough to sell, learn and iterate.",
-          "icon": "sparkles",
-          "label": "MVP",
-          "metric": "$40K–$90K · 12–20 weeks"
-        },
-        {
-          "title": "Per-Tenant Knowledge and RAG",
-          "description": "Each customer uploads their own documents into an isolated knowledge base with namespace-level separation, ingestion UI and permission-aware retrieval.",
-          "icon": "database",
-          "label": "Tenant Isolation",
-          "metric": "$65K–$150K · 14–26 weeks"
-        },
-        {
-          "title": "Agent-Powered Workflow Products",
-          "description": "SaaS products where AI agents execute multi-step tasks for users through integrations, with approvals, audit trails and per-tenant tool permissions.",
-          "icon": "workflow",
-          "label": "Agents",
-          "metric": "$80K–$200K · 16–30 weeks"
-        },
-        {
-          "title": "AI Document Processing SaaS",
-          "description": "Upload-extract-review products for invoices, contracts, claims or applications, with configurable schemas per customer and export integrations.",
-          "icon": "layers",
-          "label": "Document AI",
-          "metric": "$55K–$140K · 14–24 weeks"
-        },
-        {
-          "title": "AI Analytics and BI Products",
-          "description": "Natural-language querying over customer data, automated insights and chart generation with guardrails on generated SQL.",
-          "icon": "chart",
-          "label": "Analytics",
-          "metric": "$60K–$150K · 14–26 weeks"
-        },
-        {
-          "title": "Vertical and Enterprise AI Platforms",
-          "description": "Full-featured products for a target industry, or multi-use enterprise AI platforms with SSO, governance, audit and data residency.",
-          "icon": "cloud",
-          "label": "Platform",
-          "metric": "$100K–$500K+ · 18–42 weeks"
+          "paragraphs": [
+            "An AI SaaS product needs more than an AI model or chatbot. It needs a complete software platform that customers can access, use, and pay for.",
+            "The platform must manage user accounts, customer data, subscriptions, permissions, and AI usage. It must also deliver useful results without allowing AI costs to grow faster than revenue.",
+            "ClickMasters develops AI-powered SaaS applications with these business needs in mind. We work with startups building new products and businesses looking to add AI capabilities to existing software.",
+            "Our AI SaaS developers work with startups and established businesses to plan and develop products around their requirements. If you need an AI SaaS developer for hire, we can discuss your product scope and the development support required.",
+            "Our development process starts with understanding the product, its users, and the problem it needs to solve. We then plan the architecture, select suitable AI technologies, and develop the required features.",
+            "We can build AI SaaS products that use large language models, machine learning, retrieval-augmented generation (RAG), AI agents, and external APIs.",
+            "We also consider how the product will operate after launch. This includes customer onboarding, usage tracking, billing, monitoring, testing, and future development.",
+            "The goal is to build a useful SaaS product that can support real customers and changing business needs."
+          ]
         }
       ]
     },
     {
-      "id": "ai-saas-architecture",
+      "id": "ai-saas-development-services",
       "type": "rich-text",
-      "eyebrow": "Architecture",
-      "title": "The engineering problems unique to AI SaaS",
+      "title": "AI SaaS Development Services",
+      "tone": "default",
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "heading": "Custom AI SaaS Product Development",
+          "paragraphs": [
+            "We develop custom AI SaaS products around your business idea and customer requirements.",
+            "This can include AI assistants, intelligent search, document analysis, recommendation features, automated workflows, and other AI-powered functions.",
+            "We plan the application around its users, business model, and technical requirements. The platform can include a frontend, backend, database, APIs, user accounts, and administrative features.",
+            "Our AI SaaS app development approach considers both the AI functionality and the complete software product customers will use."
+          ]
+        },
+        {
+          "heading": "AI SaaS MVP Development",
+          "paragraphs": [
+            "An MVP helps you test your product idea before investing in a larger platform.",
+            "We develop AI SaaS MVPs with the core features needed to introduce your product to early users. This may include user registration, essential AI functionality, basic dashboards, and subscription features.",
+            "The first release should focus on the main problem your product solves. Additional features can be planned using customer feedback and product usage."
+          ]
+        },
+        {
+          "heading": "Multi-Tenant AI SaaS Development",
+          "paragraphs": [
+            "A multi-tenant SaaS application serves multiple customers through one platform. Each customer must have access only to their own permitted data and resources.",
+            "We develop multi-tenant architecture with appropriate data separation, user roles, and access controls.",
+            "For AI-powered products, this separation must also cover uploaded documents, vector databases, retrieval results, and AI conversations. Tenant isolation applies at every stage, including document ingestion and storage, embeddings and indexing, vector search, conversation history, cached responses, and API access.",
+            "This helps prevent information belonging to one customer from appearing in another customer's results."
+          ]
+        },
+        {
+          "heading": "AI Integration for Existing SaaS Products",
+          "paragraphs": [
+            "You may already have a SaaS product and want to introduce AI features without rebuilding the entire application.",
+            "We can help integrate AI capabilities into existing software through APIs and suitable model services.",
+            "Possible features include:"
+          ],
+          "bullets": [
+            "AI-powered search",
+            "Document summarization",
+            "Automated data extraction",
+            "Customer support assistants",
+            "Content generation",
+            "Predictive features",
+            "Workflow automation"
+          ],
+          "closingParagraphs": [
+            "The integration should fit your existing product architecture and customer experience.",
+            "For conversational features, we can also develop AI chatbot functionality that supports customer interactions and business workflows. Learn more about our [AI chatbot development services](https://clickmastersartificialintelligencecompany.com/ai-chatbot-development)"
+          ]
+        },
+        {
+          "heading": "Generative AI SaaS Development",
+          "paragraphs": [
+            "Generative AI can help SaaS products create, summarize, and process information.",
+            "We develop applications that use large language models (LLMs) for tasks such as text generation, question answering, document analysis, and conversational interfaces.",
+            "The implementation depends on your use case, data requirements, and expected output.",
+            "Learn more about our [generative AI development services](https://clickmastersartificialintelligencecompany.com/generative-ai-development)"
+          ]
+        },
+        {
+          "heading": "RAG and Knowledge-Based SaaS Applications",
+          "paragraphs": [
+            "RAG allows an AI application to retrieve relevant information from approved data sources before generating a response.",
+            "It can support SaaS products that work with company documents, internal knowledge bases, product information, and other business content.",
+            "We can develop document ingestion, embeddings, retrieval, and response-generation workflows.",
+            "Access controls must also apply during retrieval so users only receive information they are allowed to see.",
+            "Explore our [RAG Development Services](https://clickmastersartificialintelligencecompany.com/rag-development-services)"
+          ]
+        },
+        {
+          "heading": "AI Agent and Workflow-Based SaaS Products",
+          "paragraphs": [
+            "AI agents can help applications complete multi-step tasks using approved tools and business systems.",
+            "Examples include processing requests, retrieving information, preparing records, and supporting internal workflows.",
+            "We develop agent-based functionality with defined permissions, validation, and appropriate human oversight.",
+            "An agent should not have unrestricted access to business systems. Its actions must follow the rules and permissions of the product.",
+            "Learn more about our [AI Agent Development services](https://clickmastersartificialintelligencecompany.com/ai-agent-development-company)"
+          ]
+        },
+        {
+          "heading": "AI Document Processing SaaS",
+          "paragraphs": [
+            "AI document processing can help businesses extract and organize information from files.",
+            "A SaaS product may allow customers to upload documents, extract selected fields, review results, and export information into other systems.",
+            "We can develop document upload workflows, extraction features, validation steps, and customer-facing dashboards.",
+            "The system can also support human review when information is incomplete or requires confirmation."
+          ]
+        },
+        {
+          "heading": "AI SaaS Billing and Usage Management",
+          "paragraphs": [
+            "AI usage can create variable costs. A pricing model that ignores these costs may affect your product's margins as customer activity grows.",
+            "We can develop subscription and usage-management features based on your business model.",
+            "These may include:"
+          ],
+          "bullets": [
+            "Monthly and annual subscriptions",
+            "User and team-based plans",
+            "Usage limits and quotas",
+            "AI credits",
+            "Metered billing",
+            "Usage dashboards",
+            "Plan upgrades and cancellations",
+            "Administrative billing controls"
+          ],
+          "closingParagraphs": [
+            "The right billing model depends on how customers use your product and how its AI features generate costs."
+          ]
+        },
+        {
+          "heading": "AI SaaS Testing, Deployment, and Maintenance",
+          "paragraphs": [
+            "An AI SaaS product needs testing beyond its standard application features.",
+            "We test user workflows, integrations, permissions, and core application functions. AI features may also need evaluation using representative inputs and expected outputs.",
+            "Evaluation can cover response relevance, retrieval quality, unsupported answers, latency, request failures, model or prompt changes, and usage and cost monitoring.",
+            "This helps identify issues such as incorrect responses, retrieval problems, failed integrations, and unexpected changes after model updates.",
+            "We also support deployment, monitoring, and ongoing improvements according to the agreed project scope.",
+            "For applications that need custom AI endpoints and connections with other software, our [AI API Development services](https://clickmastersartificialintelligencecompany.com/ai-api-development) can support the required integration work"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-choose-clickmasters",
+      "type": "rich-text",
+      "title": "Why Choose ClickMasters for AI SaaS Development?",
       "tone": "surface",
       "width": "content",
       "animation": "mask-reveal",
       "layout": "sticky-heading",
       "blocks": [
         {
-          "heading": "Tenant data isolation",
+          "heading": "Experience Across Different Industries",
           "paragraphs": [
-            "In AI products, isolation failures are not just access-control bugs — a shared index or prompt context can leak one customer's data into another's answer. We enforce isolation at the storage, retrieval and prompt layers and test for cross-tenant leakage."
+            "ClickMasters brings software development experience across different business requirements and product types."
+          ],
+          "bullets": [
+            "200+ Projects",
+            "50+ Clients",
+            "10+ Years",
+            "12+ Industries",
+            "99.9% Uptime"
+          ],
+          "closingParagraphs": [
+            "These figures represent our wider project and business experience, not only AI SaaS projects."
           ]
         },
         {
-          "heading": "Unit economics and inference cost",
+          "heading": "Complete Product Development",
           "paragraphs": [
-            "Every user action can incur model cost. We meter usage per tenant, route requests to the least expensive model that meets quality, cache aggressively and align pricing tiers with real inference cost so margins hold as you grow."
+            "We consider the complete SaaS application, not just its AI features.",
+            "This includes user accounts, dashboards, databases, billing, integrations, permissions, and the infrastructure required to operate the product."
           ]
         },
         {
-          "heading": "Quality you can measure release to release",
+          "heading": "Focus on AI Costs and Product Margins",
           "paragraphs": [
-            "Evaluation datasets and automated regression tests run whenever prompts, models or retrieval change, so product updates do not silently degrade answer quality for existing customers."
+            "AI model usage can create costs every time a customer uses a feature. We consider usage tracking, cost visibility, caching, and suitable model selection as part of the technical planning.",
+            "The aim is to help you understand how AI usage affects the cost of running your SaaS product."
+          ]
+        },
+        {
+          "heading": "Customer Data Separation",
+          "paragraphs": [
+            "Multi-tenant products need clear boundaries between customer accounts.",
+            "We consider tenant-level permissions and data separation across application databases, documents, and AI retrieval workflows."
+          ]
+        },
+        {
+          "heading": "Clear Software Ownership",
+          "paragraphs": [
+            "You own the software we build for you."
+          ]
+        },
+        {
+          "heading": "Development for Startups and Enterprises",
+          "paragraphs": [
+            "A startup may need a focused MVP, while an established business may need a larger platform with existing systems and enterprise requirements.",
+            "Our enterprise AI SaaS development approach considers the product's security, integrations, permissions, data requirements, and operational needs.",
+            "If you are comparing providers and looking for the best AI SaaS development company for your project, consider their experience with complete SaaS architecture, AI integration, tenant isolation, and ongoing product requirements.",
+            "As an AI SaaS platform development company, ClickMasters plans AI SaaS platform development around the product's current needs and expected growth."
+          ]
+        },
+        {
+          "heading": "AI Workflow Automation",
+          "paragraphs": [
+            "SaaS products can use automation to reduce manual work and connect different business processes.",
+            "We can help plan AI-powered workflows that use approved tools and integrations. Explore our [AI automation services](https://clickmastersartificialintelligencecompany.com/ai-automation-services) for more information"
           ]
         }
       ]
     },
     {
-      "id": "pricing-reference",
-      "type": "table",
-      "eyebrow": "Transparent Investment",
-      "title": "AI SaaS development pricing reference",
-      "description": "Typical fixed-price ranges by product scope. Your final quote is fixed after discovery.",
-      "tone": "contrast",
-      "width": "wide",
-      "animation": "horizontal-reveal",
-      "variant": "pricing",
-      "columns": [
+      "id": "ai-saas-development-process",
+      "type": "rich-text",
+      "title": "Our AI SaaS Development Process",
+      "tone": "default",
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "key": "scope",
-          "label": "Product Scope",
-          "align": "left",
-          "width": "40%"
+          "heading": "1. Paid Discovery and Requirements",
+          "paragraphs": [
+            "We begin by understanding your product idea, target users, business model, and main requirements.",
+            "We discuss the AI features, integrations, data sources, user roles, and subscription model."
+          ]
         },
         {
-          "key": "cost",
-          "label": "Cost Range",
-          "align": "left",
-          "width": "30%"
+          "heading": "2. Product Scope and Architecture",
+          "paragraphs": [
+            "We define the product scope and technical approach.",
+            "This includes frontend and backend architecture, databases, AI model selection, APIs, tenant separation, and infrastructure requirements.",
+            "We also consider how the application will manage AI usage and customer billing."
+          ]
         },
         {
-          "key": "timeline",
-          "label": "Timeline",
-          "align": "left",
-          "width": "30%"
+          "heading": "3. UI/UX Design",
+          "paragraphs": [
+            "We plan the user journey and design the main application screens.",
+            "This may include registration, onboarding, dashboards, AI interaction screens, account settings, and administrative controls.",
+            "The design should make the product easy to understand and use."
+          ]
+        },
+        {
+          "heading": "4. Development and AI Integration",
+          "paragraphs": [
+            "Our team develops the application and connects the required AI capabilities.",
+            "This may involve LLMs, machine learning models, RAG workflows, AI agents, and external services.",
+            "We also develop the SaaS features needed to manage customers, accounts, and subscriptions."
+          ]
+        },
+        {
+          "heading": "5. Testing and Evaluation",
+          "paragraphs": [
+            "We test the application, integrations, permissions, and user workflows.",
+            "AI features are evaluated against suitable test inputs to identify incorrect responses, retrieval issues, and unexpected behavior. Evaluation also covers response relevance, retrieval quality, unsupported answers, latency, request failures, model or prompt changes, and usage and cost monitoring.",
+            "We also check how the application handles errors and changing usage levels."
+          ]
+        },
+        {
+          "heading": "6. Deployment and Handover",
+          "paragraphs": [
+            "After testing, we prepare the application for deployment according to the agreed scope.",
+            "The handover covers the agreed software deliverables and relevant technical information."
+          ]
+        },
+        {
+          "heading": "7. Ongoing Support and Improvements",
+          "paragraphs": [
+            "After launch, the product may need updates, maintenance, and improvements.",
+            "These can include new features, integration changes, performance improvements, and adjustments to AI models or usage controls."
+          ]
         }
-      ],
-      "rows": [
-        {
-          "id": "mvp",
-          "cells": {
-            "scope": "AI SaaS MVP (single AI feature, basic multi-tenancy)",
-            "cost": "$40,000 – $90,000",
-            "timeline": "12–20 weeks"
-          },
-          "highlighted": true,
-          "badge": "Most common"
-        },
-        {
-          "id": "tenant-rag",
-          "cells": {
-            "scope": "AI SaaS with per-tenant RAG knowledge bases",
-            "cost": "$65,000 – $150,000",
-            "timeline": "14–26 weeks"
-          }
-        },
-        {
-          "id": "agent-saas",
-          "cells": {
-            "scope": "AI SaaS with AI agent workflow",
-            "cost": "$80,000 – $200,000",
-            "timeline": "16–30 weeks"
-          }
-        },
-        {
-          "id": "doc-saas",
-          "cells": {
-            "scope": "AI document processing SaaS",
-            "cost": "$55,000 – $140,000",
-            "timeline": "14–24 weeks"
-          }
-        },
-        {
-          "id": "vertical",
-          "cells": {
-            "scope": "Vertical AI SaaS (full product)",
-            "cost": "$100,000 – $300,000",
-            "timeline": "18–36 weeks"
-          }
-        },
-        {
-          "id": "enterprise",
-          "cells": {
-            "scope": "Enterprise AI platform (multi-use, multi-tenant)",
-            "cost": "$200,000 – $500,000+",
-            "timeline": "24–42 weeks"
-          }
-        }
-      ],
-      "note": "Ranges reflect ClickMasters' fixed-price project fees. Hosting, model API and vector database costs are separate and modeled during discovery.",
-      "cta": {
-        "label": "See the full AI SaaS cost breakdown",
-        "href": "/ai-saas-development-cost/"
-      }
+      ]
     },
     {
       "id": "ai-saas-faqs",
       "type": "faq",
-      "eyebrow": "Frequently Asked",
-      "title": "Questions about AI SaaS development",
+      "title": "Frequently Asked Questions",
       "tone": "default",
       "width": "content",
       "animation": "fade-up",
       "variant": "indexed",
       "items": [
         {
-          "question": "How much does it cost to build an AI SaaS product?",
-          "answer": "A focused AI SaaS MVP with one core AI feature, basic multi-tenancy and billing typically costs $40,000–$90,000. Products with per-tenant knowledge bases or agent workflows run $65,000–$200,000, and full vertical or enterprise platforms $100,000–$500,000+."
+          "question": "8. How much does it cost to develop an AI SaaS product?",
+          "answer": "The cost depends on product complexity, AI functionality, integrations, user management, billing, and infrastructure requirements.\n\nA focused MVP will usually require a different scope from a multi-tenant enterprise platform. AI model usage, hosting, and third-party services may also create ongoing costs.\n\nWe define the project scope before confirming the development cost.\n\nDiscovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost."
         },
         {
-          "question": "How long does an AI SaaS MVP take?",
-          "answer": "Most MVPs launch in 12–20 weeks, including discovery, the AI core, authentication, billing and an admin console."
+          "question": "9. How long does it take to build an AI SaaS platform?",
+          "answer": "The timeline depends on the number of features, technical complexity, integrations, and testing requirements.\n\nAn MVP with a limited feature set has a different development scope from a larger platform with multi-tenancy, advanced AI workflows, and enterprise requirements.\n\nThe timeline is discussed during project planning."
         },
         {
-          "question": "How do you prevent one customer's data appearing in another's results?",
-          "answer": "We isolate tenant data at the storage, vector index and prompt-construction layers, scope every retrieval to the requesting tenant, and include cross-tenant leakage tests in the automated test suite."
+          "question": "10. Can you build an AI SaaS MVP for a startup?",
+          "answer": "Yes. We can develop an AI SaaS MVP around the main problem your product needs to solve.\n\nThe first release can focus on essential AI functionality, user accounts, and the core customer workflow. Additional features can be planned after gathering feedback from early users."
         },
         {
-          "question": "How do you keep AI costs from destroying margins?",
-          "answer": "Per-tenant usage metering, model routing to cheaper models where quality allows, caching, token budgets and pricing tiers aligned with inference cost. We model unit economics during discovery."
+          "question": "11. How do you protect customer data in a multi-tenant AI SaaS application?",
+          "answer": "We plan tenant separation and access controls across the application.\n\nThis includes customer accounts, databases, uploaded documents, and AI retrieval workflows. The implementation depends on the product architecture and data requirements.\n\nTesting should also check that one customer cannot access another customer's restricted information."
         },
         {
-          "question": "Can you build on top of OpenAI, Anthropic or open-weight models?",
-          "answer": "Yes. We are model-agnostic and often design a provider abstraction so you can switch or combine models as prices and capabilities change."
+          "question": "12. How do you control AI model costs as users increase?",
+          "answer": "AI costs can depend on model selection, request volume, input size, and output size.\n\nCost-control methods may include usage limits, caching, model selection, request optimization, and monitoring.\n\nTracking usage by customer and feature can also help identify which parts of the product generate the highest costs."
         },
         {
-          "question": "Do we own the product code?",
-          "answer": "Yes — full IP transfer of all source code, infrastructure configuration, evaluation datasets and documentation."
+          "question": "13. Can you add AI features to an existing SaaS product?",
+          "answer": "Yes. AI features can be integrated into an existing SaaS application without necessarily rebuilding the entire platform.\n\nThe approach depends on your current architecture, APIs, database, and required AI functionality.\n\nPossible additions include AI search, document processing, assistants, and automated workflows."
+        },
+        {
+          "question": "14. Which AI models and technologies can be used?",
+          "answer": "The choice depends on the product's requirements, data, performance needs, and operating costs.\n\nA solution may use large language models, machine learning, RAG, embeddings, vector databases, and external AI APIs.\n\nWe assess the technical requirements before selecting the appropriate approach."
+        },
+        {
+          "question": "15. Who owns the AI SaaS product after development?",
+          "answer": "Project ownership and handover details are covered in the development agreement. The agreement should clearly define the deliverables and any third-party services or components used by the application."
         }
       ]
     },
     {
-      "id": "consultation",
-      "type": "cta",
-      "eyebrow": "Start With a Free Consultation",
-      "heading": "Turn your AI product idea into a scoped build plan",
-      "text": "Share your product concept and target customers. An engineer will reply within one business day with MVP scope recommendations, architecture notes and a budget range.",
+      "id": "discuss-your-ai-saas-product",
+      "type": "rich-text",
+      "title": "Discuss Your AI SaaS Product",
       "tone": "contrast",
-      "width": "wide",
-      "animation": "fade-scale",
-      "primaryCta": {
-        "label": "Get Your Free AI SaaS Consultation",
-        "href": "/contact/"
-      },
-      "secondaryCta": {
-        "label": "Email the Engineering Team",
-        "href": "mailto:hello@clickmastersartificialintelligencecompany.com"
-      },
-      "contactEmail": "hello@clickmastersartificialintelligencecompany.com",
-      "variant": "orbital"
-    }
-  ],
-  "relatedPages": [
-    {
-      "title": "AI SaaS Development Cost",
-      "description": "Detailed pricing by AI SaaS product scope.",
-      "href": "/ai-saas-development-cost/"
-    },
-    {
-      "title": "AI API Development",
-      "description": "Secure, versioned APIs for AI capabilities.",
-      "href": "/ai-api-development/"
-    },
-    {
-      "title": "Generative AI Development",
-      "description": "Text, image and synthetic data generation systems.",
-      "href": "/generative-ai-development/"
-    },
-    {
-      "title": "AI SaaS Glossary Entry",
-      "description": "What makes a SaaS product AI-native.",
-      "href": "/glossary/ai-saas/"
-    },
-    {
-      "title": "Custom AI Development",
-      "description": "Custom ML, LLM and vision systems built around your data.",
-      "href": "/custom-ai-development/"
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "paragraphs": [
+            "Planning a new AI SaaS platform or adding AI to an existing product?",
+            "Talk to ClickMasters about your requirements, product scope, and development options.",
+            "Email: [hello@clickmastersartificialintelligencecompany.com](mailto:hello@clickmastersartificialintelligencecompany.com)",
+            "Phone: [+1 325 202 4074](tel:+13252024074)"
+          ]
+        }
+      ]
     }
   ]
 }
