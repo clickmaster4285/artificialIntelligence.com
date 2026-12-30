@@ -33,6 +33,7 @@ import type {
 
 import { cn } from "@/lib/utils";
 
+import { InlineText } from "../shared/InlineText";
 import { MagneticButton } from "../shared/MagneticButton";
 
 import {
@@ -1204,23 +1205,54 @@ export function NeuralCanvasHero({
           >
             {hero.description
               .split(/\n\s*\n/)
-              .map((paragraph, paragraphIndex) => (
-                <p
-                  key={`${paragraph.slice(0, 30)}-${paragraphIndex}`}
-                  className={cn(
-                    paragraphIndex === 0
-                      ? "mt-5"
-                      : "mt-4",
-                    "max-w-[660px]",
-                    "text-base",
-                    "leading-[1.8]",
-                    "text-white/52",
-                    "sm:text-lg",
-                  )}
-                >
-                  {paragraph}
-                </p>
-              ))}
+              .map((paragraph, paragraphIndex) => {
+                const lines = paragraph.split("\n");
+
+                /* A paragraph made only of "- " lines is a list. */
+                if (
+                  lines.every((line) =>
+                    line.startsWith("- "),
+                  )
+                ) {
+                  return (
+                    <ul
+                      key={`list-${paragraphIndex}`}
+                      className={cn(
+                        "mt-4 grid max-w-[660px]",
+                        "list-disc gap-x-10 gap-y-2 pl-5",
+                        "text-base leading-[1.6]",
+                        "text-white/52",
+                        "marker:text-[var(--neural-secondary)]",
+                        "sm:grid-cols-2",
+                      )}
+                    >
+                      {lines.map((line) => (
+                        <li key={line}>
+                          {line.slice(2)}
+                        </li>
+                      ))}
+                    </ul>
+                  );
+                }
+
+                return (
+                  <p
+                    key={`${paragraph.slice(0, 30)}-${paragraphIndex}`}
+                    className={cn(
+                      paragraphIndex === 0
+                        ? "mt-5"
+                        : "mt-4",
+                      "max-w-[660px]",
+                      "text-base",
+                      "leading-[1.8]",
+                      "text-white/52",
+                      "sm:text-lg",
+                    )}
+                  >
+                    {paragraph}
+                  </p>
+                );
+              })}
           </MotionReveal>
 
           <MotionReveal
@@ -1301,7 +1333,12 @@ export function NeuralCanvasHero({
                   <Check className="h-3 w-3 text-emerald-300" />
                 </span>
 
-                {hero.trustText}
+                <span className="min-w-0">
+                  <InlineText
+                    text={hero.trustText}
+                    linkClassName="text-white/70 underline decoration-[var(--neural-primary)] underline-offset-4 transition-colors [overflow-wrap:anywhere] hover:text-white"
+                  />
+                </span>
               </div>
             </MotionReveal>
           )}
