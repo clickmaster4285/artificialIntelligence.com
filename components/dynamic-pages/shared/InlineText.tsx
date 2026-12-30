@@ -39,7 +39,7 @@ export function isOwnSiteHref(href: string): boolean {
 
 export function InlineText({
   text,
-  linkClassName = "font-semibold text-white underline decoration-[var(--neural-primary)] underline-offset-4 transition-colors hover:text-[var(--neural-highlight)]",
+  linkClassName = "[overflow-wrap:anywhere] font-semibold text-white underline decoration-[var(--neural-primary)] underline-offset-4 transition-colors hover:text-[var(--neural-highlight)]",
 }: {
   text: string;
   linkClassName?: string;

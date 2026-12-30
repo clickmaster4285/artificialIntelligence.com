@@ -33,6 +33,7 @@ import type {
 
 import { cn } from "@/lib/utils";
 
+import { InlineText } from "../shared/InlineText";
 import { MagneticButton } from "../shared/MagneticButton";
 
 import {
@@ -1301,7 +1302,12 @@ export function NeuralCanvasHero({
                   <Check className="h-3 w-3 text-emerald-300" />
                 </span>
 
-                {hero.trustText}
+                <span className="min-w-0">
+                  <InlineText
+                    text={hero.trustText}
+                    linkClassName="text-white/70 underline decoration-[var(--neural-primary)] underline-offset-4 transition-colors [overflow-wrap:anywhere] hover:text-white"
+                  />
+                </span>
               </div>
             </MotionReveal>
           )}
