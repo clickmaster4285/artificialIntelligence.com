@@ -2,8 +2,8 @@
   "slug": "ai-chatbot-development",
   "status": "published",
   "seo": {
-    "title": "AI Chatbot Development Services | ClickMasters AI",
-    "description": "ClickMasters AI chatbot development: customer service, helpdesk and sales assistants grounded in your data and linked to your CRM. From $8K, fixed-price.",
+    "title": "AI Chatbot Development Services in USA | ClickMasters",
+    "description": "ClickMasters builds custom AI chatbots for US businesses. Get AI-powered customer support, ecommerce, website, and enterprise chatbot solutions.",
     "canonical": "/ai-chatbot-development/",
     "primaryKeyword": "ai chatbot development",
     "secondaryKeywords": [
@@ -32,20 +32,13 @@
     "customCursor": true
   },
   "hero": {
-    "eyebrow": "Assistants That Resolve, Not Just Reply",
-    "title": "AI Chatbot Development Services",
-    "highlightedText": "From $8K",
-    "description": "ClickMasters builds AI chatbots and assistants grounded in your knowledge and connected to your systems — customer service bots that look up orders and escalate cleanly, internal helpdesk assistants in Slack or Teams, sales qualification bots that book meetings, and omnichannel platforms across web and messaging channels.",
+    "title": "Custom AI Chatbot Development Services for US Businesses",
+    "description": "Customers expect quick answers. When support teams take too long to respond, businesses can lose sales and customer trust. Employees can also waste time searching through documents, systems, and internal information.\n\nClickMasters provides AI chatbot development services for businesses that want to improve customer communication and simplify everyday work. We build custom AI chatbots for websites, ecommerce stores, mobile applications, and enterprise environments.\n\nOur chatbots can understand natural language, answer questions using approved business information, connect with existing systems, and support defined workflows. They can also hand conversations to human staff when a request needs further attention.\n\nWhether you need a customer support assistant, an ecommerce chatbot, or an internal business assistant, we can help you plan and develop a solution around your requirements. If you are planning AI chatbot development in USA, start with the questions your customers or employees ask most.\n\nHave a chatbot project in mind? Contact ClickMasters to discuss your goals and technical needs.",
     "primaryCta": {
-      "label": "Get a Free Chatbot Consultation",
-      "href": "#consultation",
-      "ariaLabel": "Get a free AI chatbot development consultation with 24-hour response"
+      "label": "Contact ClickMasters",
+      "href": "https://clickmastersartificialintelligencecompany.com/contact"
     },
-    "secondaryCta": {
-      "label": "Explore Chatbot Types",
-      "href": "#capabilities"
-    },
-    "trustText": "Fixed-price · Full IP ownership · Human handoff built in",
+    "trustText": "Email: [hello@clickmastersartificialintelligencecompany.com](mailto:hello@clickmastersartificialintelligencecompany.com) · Phone: [+1 325 202 4074](tel:+13252024074)",
     "visual": {
       "type": "neural-sphere",
       "label": "Chatbot stack",
@@ -60,292 +53,358 @@
   },
   "sections": [
     {
-      "id": "capabilities",
-      "type": "feature-grid",
-      "eyebrow": "What We Build",
-      "title": "AI chatbots for customers, employees and sales teams",
-      "description": "Grounded answers, real system actions and clean escalation to people.",
-      "tone": "default",
-      "width": "wide",
-      "animation": "stagger",
-      "variant": "bento",
-      "columns": 2,
-      "items": [
+      "id": "about-ai-chatbot-development-company",
+      "type": "rich-text",
+      "title": "About Our AI Chatbot Development Company",
+      "tone": "surface",
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "title": "Customer Service Bots",
-          "description": "Bots that answer from your knowledge base, read and update CRM or order data, and hand off to agents with full context when needed.",
-          "icon": "bot",
-          "label": "Support",
-          "metric": "$20K–$120K",
-          "link": {
-            "label": "Customer service AI",
-            "href": "/ai-development/customer-service/"
-          }
-        },
-        {
-          "title": "Internal HR and IT Helpdesk Assistants",
-          "description": "Assistants in Slack or Microsoft Teams that answer policy, IT and HR questions from internal documents.",
-          "icon": "workflow",
-          "label": "Internal",
-          "metric": "$10K–$30K"
-        },
-        {
-          "title": "Sales Qualification and Lead Generation Bots",
-          "description": "Website and messaging bots that qualify leads, route them in your CRM and schedule meetings.",
-          "icon": "chart",
-          "label": "Sales",
-          "metric": "$20K–$55K"
-        },
-        {
-          "title": "RAG Document Assistants",
-          "description": "Assistants over large knowledge bases with a vector database, embedding pipeline and multiple sources — answers cite where they came from.",
-          "icon": "database",
-          "label": "Knowledge",
-          "metric": "$30K–$90K",
-          "link": {
-            "label": "RAG development services",
-            "href": "/rag-development-services/"
-          }
-        },
-        {
-          "title": "WhatsApp and Messaging Bots",
-          "description": "Bots on messaging channels with the messaging API, compliance requirements and persistent sessions handled.",
-          "icon": "network",
-          "label": "Messaging",
-          "metric": "$25K–$65K"
-        },
-        {
-          "title": "Enterprise Omnichannel Platforms",
-          "description": "One assistant across all channels with agent handoff and an analytics dashboard.",
-          "icon": "cloud",
-          "label": "Omnichannel",
-          "metric": "$80K–$200K+"
+          "paragraphs": [
+            "ClickMasters develops custom AI and software solutions for businesses. Our experience across software projects helps us approach chatbot development as a complete software solution, not just a chat interface.",
+            "A useful chatbot needs more than a language model. It may need access to company documents, customer information, business applications, and internal workflows. It also needs clear instructions, suitable access controls, and a way to handle questions it cannot answer.",
+            "Our team considers these requirements when planning an AI chatbot development project. We focus on the chatbot’s purpose, the people who will use it, the information it needs, and how it should fit into your existing business processes.",
+            "We also provide AI chatbot development for law firms, including client enquiry handling and document-based answers with access controls."
+          ]
         }
       ]
     },
     {
-      "id": "chatbot-engineering",
+      "id": "ai-chatbot-development-services",
       "type": "rich-text",
-      "eyebrow": "How We Engineer It",
-      "title": "What separates a useful chatbot from a frustrating one",
+      "title": "Our AI Chatbot Development Services",
+      "tone": "default",
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "paragraphs": [
+            "We develop AI-powered chatbots for different business needs. The features and integrations depend on your goals, available data, and technical environment."
+          ]
+        },
+        {
+          "heading": "1. Custom AI Chatbot Development",
+          "paragraphs": [
+            "Our custom AI chatbot development services help businesses build assistants around their own information, workflows, and customer needs.",
+            "A custom solution can include:"
+          ],
+          "bullets": [
+            "Natural language understanding to interpret user questions.",
+            "AI-generated responses based on instructions and available context.",
+            "Conversation history and context handling.",
+            "Connections to approved business data sources.",
+            "Custom chatbot interfaces for websites and applications.",
+            "Human handoff when a request needs staff support."
+          ],
+          "closingParagraphs": [
+            "This approach is useful when a standard chatbot platform cannot support the required features or business processes."
+          ]
+        },
+        {
+          "heading": "2. Customer Support AI Chatbot Development",
+          "paragraphs": [
+            "Support teams often spend time answering repeated questions about services, accounts, orders, and company policies. An AI support chatbot can handle suitable routine inquiries and help customers find information without waiting for an agent.",
+            "Our customer support AI chatbot development service can include:"
+          ],
+          "bullets": [
+            "Answers to common customer questions.",
+            "Product and service information.",
+            "Support for account and order inquiries.",
+            "Knowledge base and help center connections.",
+            "Conversation history for support staff.",
+            "Escalation when the chatbot cannot resolve a request."
+          ],
+          "closingParagraphs": [
+            "The chatbot can be configured to avoid guessing when information is missing. It can direct the customer to a human agent instead."
+          ]
+        },
+        {
+          "heading": "3. AI Chatbot Development for Ecommerce",
+          "paragraphs": [
+            "Online stores receive questions about products, stock, delivery, payments, orders, and returns. An ecommerce chatbot can help customers find relevant information and support their buying journey.",
+            "Our AI chatbot development service for ecommerce can include:"
+          ],
+          "bullets": [
+            "Product information and discovery.",
+            "Answers about shipping and delivery policies.",
+            "Order status enquiries through approved integrations.",
+            "Return and refund guidance.",
+            "Product recommendations based on available catalog information.",
+            "Customer support and human handoff."
+          ],
+          "closingParagraphs": [
+            "Where the required systems support it, the chatbot can connect with ecommerce platforms, order management tools, and customer support applications. Actions involving customer accounts or orders should follow the store’s access and approval rules."
+          ]
+        },
+        {
+          "heading": "4. AI Chatbot Development for Websites",
+          "paragraphs": [
+            "A website chatbot gives visitors a direct way to ask questions and learn about your business.",
+            "Our AI chatbot development service for websites can support:"
+          ],
+          "bullets": [
+            "Answers based on approved website content.",
+            "Service and product enquiries.",
+            "Lead qualification and enquiry collection.",
+            "Appointment or contact requests.",
+            "Customer support questions.",
+            "Handoff to the relevant business team."
+          ],
+          "closingParagraphs": [
+            "The chatbot can be designed around your website’s content, user journey, and brand requirements."
+          ]
+        },
+        {
+          "heading": "5. Enterprise AI Chatbot Development",
+          "paragraphs": [
+            "Large businesses may store information across departments, databases, document systems, and business applications. Employees can lose time searching for information or asking different teams for help.",
+            "Our enterprise AI chatbot development services can help make approved information easier to access.",
+            "Depending on the project, an enterprise chatbot can include:"
+          ],
+          "bullets": [
+            "Internal knowledge assistants for employees.",
+            "HR and IT support enquiries.",
+            "Retrieval from approved business documents.",
+            "CRM, ERP, and help desk integrations.",
+            "Role-based access to information.",
+            "Department-specific chatbot workflows.",
+            "Activity records and monitoring.",
+            "Human approval for selected actions."
+          ],
+          "closingParagraphs": [
+            "Enterprise chatbot access must respect the permissions of the person using it. A user should not receive information simply because the chatbot can retrieve it. Our enterprise AI chatbot development service starts by confirming who needs access to which information."
+          ]
+        },
+        {
+          "heading": "6. RAG-Powered Chatbot Development",
+          "paragraphs": [
+            "A general AI model may not know your latest business policies, product details, or internal documents. Retrieval-augmented generation (RAG) helps a chatbot retrieve relevant information from approved sources before generating an answer.",
+            "A RAG chatbot may use:"
+          ],
+          "bullets": [
+            "Document and data extraction.",
+            "Text processing and chunking.",
+            "Embeddings and vector search.",
+            "Relevant information retrieval.",
+            "Context-based response generation.",
+            "Source references where supported."
+          ],
+          "closingParagraphs": [
+            "RAG can help connect chatbot answers to business information. However, it does not guarantee accuracy. The quality of the source data, retrieval process, permissions, and testing all affect the result.",
+            "Learn more: [RAG development services](https://clickmastersartificialintelligencecompany.com/rag-development-services)"
+          ]
+        },
+        {
+          "heading": "7. Conversational AI and Generative AI Chatbots",
+          "paragraphs": [
+            "Conversational AI helps a chatbot understand user intent and manage the flow of an interaction. Generative AI focuses on producing responses using the model, instructions, and information available to it.",
+            "Our conversational AI chatbot development can combine these capabilities to support more natural interactions. Depending on the requirements, this may include context handling, intent recognition, language model integration, and knowledge retrieval.",
+            "For broader generative AI solutions, visit: [generative AI solutions](https://clickmastersartificialintelligencecompany.com/generative-ai-development)"
+          ]
+        },
+        {
+          "heading": "8. AI Chatbot App Development",
+          "paragraphs": [
+            "Businesses may need chatbot features inside an existing web or mobile application. Our AI chatbot app development services focus on adding conversational interfaces to applications and connecting them with existing application features.",
+            "The solution can support user questions, information retrieval, account-related enquiries, and approved application workflows. Authentication and access controls should follow the application’s existing security requirements. As an AI chatbot app development company, we review how the chatbot will fit your current screens and user journeys."
+          ]
+        },
+        {
+          "heading": "9. Chatbot Integrations and Business Workflows",
+          "paragraphs": [
+            "A chatbot becomes more useful when it can work with the systems your business already uses.",
+            "We can develop connections with suitable CRM platforms, help desks, databases, ecommerce systems, internal applications, and custom APIs.",
+            "Possible functions include retrieving customer information, creating support tickets, checking order details, and sending requests to business systems. Each integration is assessed based on API access, permissions, and technical limits.",
+            "For businesses that need broader workflow automation across connected systems, explore our [AI automation services](https://clickmastersartificialintelligencecompany.com/ai-automation-services)",
+            "A chatbot handles conversations and defined workflows, while an AI agent can plan and carry out multi-step tasks with permissions and controls. Explore our [AI agent development service](https://clickmastersartificialintelligencecompany.com/ai-agent-development-company)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-choose-clickmasters",
+      "type": "rich-text",
+      "title": "Why Choose ClickMasters for AI Chatbot Development?",
       "tone": "surface",
       "width": "content",
       "animation": "mask-reveal",
       "layout": "sticky-heading",
       "blocks": [
         {
-          "heading": "Grounded in your knowledge",
           "paragraphs": [
-            "Answers are retrieved from your own documents and data, not improvised by the model, which reduces hallucination and keeps answers consistent with policy."
-          ],
-          "links": [
-            {
-              "label": "What is AI hallucination?",
-              "href": "/glossary/ai-hallucination/"
-            }
+            "Choosing an AI chatbot development company, agency, or firm is an important decision. The solution should fit your business, work with the right information, and be clear about what it can and cannot do. Our AI chatbot developers consider these requirements when planning and building a solution. Businesses looking to hire AI chatbot developers can discuss their project needs, technical requirements, and expected scope with our team. When you compare an AI chatbot development company in USA, ask how it handles data, access, and human handoff."
           ]
         },
         {
-          "heading": "Integrations do the real work",
+          "heading": "Experience Across Software Projects",
           "paragraphs": [
-            "Most of the value — and most of the cost — comes from integrations: CRM and ERP access, order management, scheduling and ticketing. We scope each integration explicitly."
+            "Our wider software development experience includes:"
+          ],
+          "bullets": [
+            "200+ Projects",
+            "50+ Clients",
+            "10+ Years",
+            "12+ Industries"
+          ],
+          "closingParagraphs": [
+            "These figures represent our overall software development experience, not chatbot-only projects."
           ]
         },
         {
-          "heading": "Guardrails and human handoff",
+          "heading": "Development Around Your Requirements",
           "paragraphs": [
-            "Bots stay within defined topics, validate outputs and escalate to a person with the conversation history when they cannot help or a customer asks."
-          ],
-          "links": [
-            {
-              "label": "Conversational AI explained",
-              "href": "/glossary/conversational-ai/"
-            }
+            "We consider your business processes, users, data, and existing systems before defining the chatbot’s functionality. This helps keep the solution focused on the problems it needs to solve."
+          ]
+        },
+        {
+          "heading": "Clear Software Ownership",
+          "paragraphs": [
+            "You own the software we build for you."
+          ]
+        },
+        {
+          "heading": "Focus on Data and Access Control",
+          "paragraphs": [
+            "A chatbot should only use information it is allowed to access. We consider authentication, permissions, data sources, and system connections as part of the solution design."
+          ]
+        },
+        {
+          "heading": "Reliability and Support",
+          "paragraphs": [
+            "Our stated uptime figure is 99.9% Uptime.",
+            "We can also discuss maintenance and technical support requirements for your chatbot after deployment."
+          ]
+        },
+        {
+          "heading": "Clear Project Communication",
+          "paragraphs": [
+            "You should understand the planned features, project scope, integrations, and responsibilities before development begins. We keep these details clear so you can make informed decisions throughout the project."
           ]
         }
       ]
     },
     {
-      "id": "pricing-reference",
-      "type": "table",
-      "eyebrow": "Transparent Investment",
-      "title": "AI chatbot development pricing reference",
-      "description": "Typical fixed-price ranges by chatbot type. Your final quote is fixed after discovery.",
-      "tone": "contrast",
-      "width": "wide",
-      "animation": "horizontal-reveal",
-      "variant": "pricing",
-      "columns": [
+      "id": "ai-chatbot-development-process",
+      "type": "rich-text",
+      "title": "Our AI Chatbot Development Process",
+      "tone": "default",
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "key": "type",
-          "label": "Chatbot Type",
-          "align": "left",
-          "width": "40%"
+          "paragraphs": [
+            "Our process helps move a chatbot project from business requirements to a tested solution. We use it to plan AI chatbot development USA businesses can apply to everyday work."
+          ]
         },
         {
-          "key": "cost",
-          "label": "Cost Range",
-          "align": "left",
-          "width": "25%"
+          "heading": "10. Paid Discovery",
+          "paragraphs": [
+            "We review your goals, users, required features, data sources, integrations, and security needs. This helps identify the work involved and define the project scope."
+          ]
         },
         {
-          "key": "driver",
-          "label": "What Drives the Cost",
-          "align": "left",
-          "width": "35%"
+          "heading": "11. Planning and Architecture",
+          "paragraphs": [
+            "We plan the chatbot’s interface, conversation flow, AI components, data access, and system connections. We also define when the chatbot should answer, ask for more information, or hand a request to a person."
+          ]
+        },
+        {
+          "heading": "12. Data and Knowledge Preparation",
+          "paragraphs": [
+            "If the chatbot needs company information, we review the available documents and data sources. We prepare the approved content and plan how the chatbot will retrieve relevant information."
+          ]
+        },
+        {
+          "heading": "13. Development and Integration",
+          "paragraphs": [
+            "We develop the chatbot and connect the agreed systems. This may include the user interface, backend services, language model, RAG components, APIs, and business workflows."
+          ]
+        },
+        {
+          "heading": "14. Testing and Review",
+          "paragraphs": [
+            "We test realistic user questions and business scenarios. Checks can cover answer quality, missing information, access permissions, integration behavior, and human handoff.",
+            "We also review how the chatbot responds when a connected system is unavailable or it cannot find a reliable answer."
+          ]
+        },
+        {
+          "heading": "15. Deployment and Handover",
+          "paragraphs": [
+            "After the agreed testing and acceptance checks, we prepare the chatbot for deployment. We provide the agreed software, configuration, access, and technical handover materials."
+          ]
+        },
+        {
+          "heading": "16. Ongoing Maintenance",
+          "paragraphs": [
+            "After launch, the chatbot may need updates as business information, systems, and user needs change. Support can include agreed maintenance, issue investigation, integration updates, and improvements."
+          ]
         }
-      ],
-      "rows": [
-        {
-          "id": "faq-bot",
-          "cells": {
-            "type": "Basic FAQ / info bot (no integrations)",
-            "cost": "$8,000 – $20,000",
-            "driver": "LLM API + limited knowledge base + web widget"
-          }
-        },
-        {
-          "id": "helpdesk",
-          "cells": {
-            "type": "Internal HR/IT helpdesk assistant",
-            "cost": "$10,000 – $30,000",
-            "driver": "RAG over internal docs + Slack/Teams integration"
-          }
-        },
-        {
-          "id": "cs-basic",
-          "cells": {
-            "type": "Customer service bot (basic, 1–2 integrations)",
-            "cost": "$20,000 – $50,000",
-            "driver": "RAG + CRM read access + escalation"
-          },
-          "highlighted": true,
-          "badge": "Most common"
-        },
-        {
-          "id": "cs-full",
-          "cells": {
-            "type": "Customer service bot (full, 5+ integrations)",
-            "cost": "$50,000 – $120,000",
-            "driver": "RAG + CRM/ERP write access + order management"
-          }
-        },
-        {
-          "id": "sales",
-          "cells": {
-            "type": "Sales qualification / lead gen bot",
-            "cost": "$20,000 – $55,000",
-            "driver": "CRM integration + lead routing + scheduling"
-          }
-        },
-        {
-          "id": "rag-assistant",
-          "cells": {
-            "type": "RAG document assistant (large knowledge base)",
-            "cost": "$30,000 – $90,000",
-            "driver": "Vector database + embedding pipeline + multi-source"
-          }
-        },
-        {
-          "id": "messaging",
-          "cells": {
-            "type": "WhatsApp / messaging channel bot",
-            "cost": "$25,000 – $65,000",
-            "driver": "Messaging API + compliance + persistent sessions"
-          }
-        },
-        {
-          "id": "omnichannel",
-          "cells": {
-            "type": "Enterprise omnichannel platform",
-            "cost": "$80,000 – $200,000+",
-            "driver": "All channels + agent handoff + analytics dashboard"
-          }
-        }
-      ],
-      "note": "Ranges reflect ClickMasters' fixed-price project fees. LLM API, knowledge base maintenance and monitoring costs are separate and modeled during discovery.",
-      "cta": {
-        "label": "See the full AI chatbot cost breakdown",
-        "href": "/ai-chatbot-development-cost/"
-      }
+      ]
     },
     {
       "id": "chatbot-faqs",
       "type": "faq",
-      "eyebrow": "Frequently Asked",
-      "title": "Questions about AI chatbot development",
+      "title": "Frequently Asked Questions",
       "tone": "default",
       "width": "content",
       "animation": "fade-up",
       "variant": "indexed",
       "items": [
         {
-          "question": "How much does AI chatbot development cost?",
-          "answer": "AI chatbot development ranges from $8,000 for a basic FAQ bot to $200,000+ for an enterprise omnichannel platform. Most mid-complexity projects — a customer service bot with CRM integration, an internal knowledge assistant or a sales qualification bot — fall in the $25,000–$80,000 range."
+          "question": "17. How much does custom AI chatbot development cost?",
+          "answer": "The cost depends on the chatbot’s features, integrations, data sources, security needs, and expected usage. A simple website chatbot has different requirements from an enterprise solution connected to several business systems.\n\nDiscovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost."
         },
         {
-          "question": "What does a chatbot cost to run after launch?",
-          "answer": "Ongoing costs include LLM API usage ($2,400–$18,000 per year), knowledge base maintenance ($5,000–$15,000 per year) and monitoring and support ($3,000–$8,000 per year), depending on volume and scope."
+          "question": "18. How long does it take to develop an AI chatbot?",
+          "answer": "The development time depends on the project scope, data readiness, integrations, and testing requirements. A chatbot with several business integrations or complex access rules needs more planning and development than a basic assistant. We define the expected schedule after reviewing the requirements."
         },
         {
-          "question": "Can the chatbot take actions, not just answer questions?",
-          "answer": "Yes. With CRM, ERP or order-management integrations, chatbots can look up and update records, create tickets and schedule meetings — with permissions and confirmation steps defined per action."
+          "question": "19. What is the difference between an AI chatbot and a rule-based chatbot?",
+          "answer": "A rule-based chatbot follows predefined questions, answers, and conversation paths. An AI chatbot can interpret natural language and generate responses using its model and available context. Some solutions combine both methods to keep important business workflows controlled."
         },
         {
-          "question": "How do you stop the chatbot from making things up?",
-          "answer": "We ground answers in retrieved content from your knowledge base, restrict the bot to defined topics, validate outputs and route uncertain cases to a person."
+          "question": "20. Can an AI chatbot connect with our CRM or help desk?",
+          "answer": "Yes, if the required system provides suitable APIs or integration options. Depending on access and scope, a chatbot may retrieve customer information, create support tickets, or pass conversation details to an agent."
         },
         {
-          "question": "Which channels can the chatbot run on?",
-          "answer": "Website chat widgets, Slack and Microsoft Teams, WhatsApp and other messaging channels, or all of them through an omnichannel platform."
+          "question": "21. Can an AI chatbot use our internal documents and business data?",
+          "answer": "Yes. A chatbot can use approved documents and data sources through a retrieval system such as RAG. Access permissions should be applied so users only receive information they are authorized to see."
         },
         {
-          "question": "Who owns the chatbot?",
-          "answer": "You do — code, prompts, knowledge base pipelines and documentation are transferred at completion."
+          "question": "22. What happens when the chatbot cannot answer a question?",
+          "answer": "The chatbot can be configured to say when it lacks enough information and direct the user to a human agent. It can also pass the conversation history and relevant details to the support team."
+        },
+        {
+          "question": "23. How do you help keep an enterprise AI chatbot secure?",
+          "answer": "Security depends on the data, infrastructure, integrations, and intended use. Depending on the project, safeguards may include authentication, role-based access, encryption, restricted data retrieval, audit records, and defined data retention rules. Regulatory requirements must be assessed for the specific use case."
+        },
+        {
+          "question": "24. Do you provide support after the chatbot is launched?",
+          "answer": "Post-launch support can be included based on the agreed project scope. It may cover maintenance, technical issues, integration updates, and improvements to chatbot behavior as business requirements change."
         }
       ]
     },
     {
-      "id": "consultation",
-      "type": "cta",
-      "eyebrow": "Start With a Free Consultation",
-      "heading": "Scope a chatbot that actually resolves requests",
-      "text": "Tell us who the chatbot will serve and which systems it needs to reach. An engineer will reply within one business day with an approach and budget range.",
+      "id": "discuss-your-ai-chatbot-project",
+      "type": "rich-text",
+      "title": "Ready to Discuss Your AI Chatbot Project?",
       "tone": "contrast",
-      "width": "wide",
-      "animation": "fade-scale",
-      "primaryCta": {
-        "label": "Get Your Free Chatbot Consultation",
-        "href": "/contact/"
-      },
-      "secondaryCta": {
-        "label": "Email the Engineering Team",
-        "href": "mailto:hello@clickmastersartificialintelligencecompany.com"
-      },
-      "contactEmail": "hello@clickmastersartificialintelligencecompany.com",
-      "variant": "orbital"
-    }
-  ],
-  "relatedPages": [
-    {
-      "title": "AI Chatbot Development Cost",
-      "description": "Detailed pricing by chatbot type and 3-year TCO.",
-      "href": "/ai-chatbot-development-cost/"
-    },
-    {
-      "title": "RAG Development Services",
-      "description": "Grounded question answering over your knowledge.",
-      "href": "/rag-development-services/"
-    },
-    {
-      "title": "AI Agent Development Company",
-      "description": "Multi-step agents that reason and take action.",
-      "href": "/ai-agent-development-company/"
-    },
-    {
-      "title": "Conversational AI Glossary Entry",
-      "description": "How AI systems hold natural conversations.",
-      "href": "/glossary/conversational-ai/"
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "paragraphs": [
+            "Tell us what you want your chatbot to do, who will use it, and which systems it needs to connect with. ClickMasters can help assess the requirements and plan a suitable development approach. If you need an enterprise AI chatbot development company, share your departments, systems, and permission needs with us.",
+            "Email: [hello@clickmastersartificialintelligencecompany.com](mailto:hello@clickmastersartificialintelligencecompany.com)",
+            "Phone: [+1 325 202 4074](tel:+13252024074)"
+          ]
+        }
+      ]
     }
   ]
 }
