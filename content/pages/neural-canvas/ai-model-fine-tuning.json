@@ -2,8 +2,8 @@
   "slug": "ai-model-fine-tuning",
   "status": "published",
   "seo": {
-    "title": "AI Model Fine-Tuning Services | ClickMasters AI",
-    "description": "AI model fine-tuning services: LoRA/QLoRA, full, instruction and embedding tuning on your data, tested against a baseline. From $5K; you own the weights.",
+    "title": "AI Model Fine-Tuning Services USA | ClickMasters",
+    "description": "ClickMasters provides AI model fine-tuning services for US businesses. Adapt AI models with custom data, supervised training, evaluation, and deployment.",
     "canonical": "/ai-model-fine-tuning/",
     "primaryKeyword": "ai model fine-tuning services",
     "secondaryKeywords": [
@@ -32,308 +32,427 @@
     "customCursor": true
   },
   "hero": {
-    "eyebrow": "Models Adapted to Your Domain",
-    "title": "AI Model Fine-Tuning Services",
-    "highlightedText": "From $5K · You Own the Weights",
-    "description": "ClickMasters fine-tunes open-weight and API-hosted language models on your data so they produce your formats, follow your style and use your domain vocabulary reliably. We handle the part that determines most of the cost and most of the quality — training data preparation — and pair every model with an evaluation suite that proves it beats the baseline before it ships.",
+    "title": "Custom AI Model Fine-Tuning for Business Applications",
+    "highlightedText": "Make AI work more consistently with your business tasks, data and workflows.",
+    "description": "ClickMasters provides AI model fine-tuning services for businesses across the United States. We help adapt pre-trained AI models to specific tasks, domain requirements, response patterns and application needs.\n\nA general-purpose AI model may produce useful answers but still struggle with your business requirements. It might use inconsistent terminology, miss important instructions, return the wrong output format or require long prompts to complete a repeated task.\n\nFine-tuning can help address these problems when the model needs to learn a more consistent way to perform a defined task.\n\nOur approach starts with the problem, not the training method. We assess your use case, available data and existing model performance before deciding whether fine-tuning is the right option. We then plan the training approach, prepare suitable examples, evaluate the results and help integrate the model into your application.\n\nClickMasters at a glance\n\n- 200+ Projects\n- 50+ Clients\n- 10+ Years\n- 12+ Industries\n- 99.9% Uptime",
     "primaryCta": {
-      "label": "Get a Free Fine-Tuning Assessment",
-      "href": "#consultation",
-      "ariaLabel": "Get a free AI model fine-tuning assessment with 24-hour response"
+      "label": "Discuss Your AI Model Requirements",
+      "href": "#discuss-your-ai-model-fine-tuning-project"
     },
-    "secondaryCta": {
-      "label": "Explore Fine-Tuning Methods",
-      "href": "#capabilities"
-    },
-    "trustText": "Fixed-price · Full IP including model weights · Self-hosted options",
+    "trustText": "Email: [hello@clickmastersartificialintelligencecompany.com](mailto:hello@clickmastersartificialintelligencecompany.com) · Phone: [+1 325 202 4074](tel:+13252024074)",
     "visual": {
       "type": "neural-sphere",
       "label": "Fine-tuning stack",
       "modelNames": [
         "LoRA",
         "QLoRA",
-        "Llama",
-        "Mistral",
-        "GPT-4o"
+        "SFT",
+        "PEFT",
+        "RAG"
       ]
     }
   },
   "sections": [
     {
-      "id": "capabilities",
-      "type": "feature-grid",
-      "eyebrow": "What We Fine-Tune",
-      "title": "Fine-tuning methods matched to your task, data and budget",
-      "description": "We recommend the lightest method that meets your quality target — and tell you when prompting or RAG will do the job instead.",
-      "tone": "default",
-      "width": "wide",
-      "animation": "stagger",
-      "variant": "bento",
-      "columns": 2,
-      "items": [
+      "id": "about-ai-model-fine-tuning-services",
+      "type": "rich-text",
+      "title": "About AI Model Fine-Tuning Services",
+      "tone": "surface",
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "title": "Parameter-Efficient Fine-Tuning (LoRA / QLoRA)",
-          "description": "Adapt 7B–70B open-weight models such as Llama 3 and Mistral by training only a small fraction of parameters — lower GPU cost, faster iteration and deployable on modest hardware.",
-          "icon": "layers",
-          "label": "Most Common",
-          "metric": "$8K–$60K · 4–14 weeks",
-          "link": {
-            "label": "What is PEFT?",
-            "href": "/glossary/parameter-efficient-fine-tuning-peft/"
-          }
+          "heading": "What Is AI Model Fine-Tuning?",
+          "paragraphs": [
+            "AI model fine-tuning is the process of adapting an existing pre-trained model using additional examples or training data. The goal is to improve how the model performs a specific task or follows defined requirements.",
+            "A foundation model already learns general language patterns, concepts and relationships during its original training. Fine-tuning builds on that starting point. It uses a more focused dataset to guide the model toward the behavior required by an application.",
+            "For example, a business may need an AI model to:"
+          ],
+          "bullets": [
+            "Classify customer support requests using its own categories.",
+            "Extract defined fields from business documents.",
+            "Follow a consistent response structure.",
+            "Use industry-specific terminology.",
+            "Produce outputs that follow an established writing or reporting style.",
+            "Handle repeated instructions with fewer prompt examples."
+          ],
+          "closingParagraphs": [
+            "Fine-tuning does not mean building a foundation model from scratch. It usually starts with an existing model and adapts it for a more specific purpose."
+          ]
         },
         {
-          "title": "Full Fine-Tuning",
-          "description": "Update all model weights when a task needs deeper adaptation than LoRA can deliver — for small models on focused datasets or large models at enterprise scale.",
-          "icon": "brain",
-          "label": "Deep Adaptation",
-          "metric": "$15K–$120K · 6–20 weeks"
+          "heading": "When Does a Business Need to Fine-Tune an AI Model?",
+          "paragraphs": [
+            "Fine-tuning may be worth considering when a model repeatedly fails to follow a task-specific pattern, even after its prompts and examples have been improved.",
+            "Common problems include:"
+          ],
+          "bullets": [
+            "**Inconsistent responses:** Similar requests produce different formats or levels of detail.",
+            "**Unreliable task performance:** The model struggles with a repeated classification, extraction or transformation task.",
+            "**Long and complex prompts:** The application needs many repeated instructions and examples.",
+            "**Specialized terminology:** The model does not handle the language or patterns used in a particular business domain.",
+            "**High usage costs:** Repeated instructions and large prompts increase token use.",
+            "**Workflow limitations:** The model does not follow the response structure required by the application."
+          ],
+          "closingParagraphs": [
+            "These problems do not automatically mean fine-tuning is necessary. They need to be tested against a clear baseline first."
+          ]
         },
         {
-          "title": "Instruction Fine-Tuning",
-          "description": "Train a custom chat or task model to follow your instructions, output formats and tone consistently — useful when prompting alone produces inconsistent structure.",
-          "icon": "bot",
-          "label": "Custom Chat Models",
-          "metric": "$15K–$50K · 5–12 weeks",
-          "link": {
-            "label": "What is instruction tuning?",
-            "href": "/glossary/instruction-tuning/"
-          }
+          "heading": "Fine-Tuning vs. RAG vs. Prompt Engineering",
+          "paragraphs": [
+            "Choosing the right approach is one of the most important decisions in an AI project. Fine-tuning, retrieval-augmented generation and prompt engineering solve different problems.",
+            "**Prompt engineering** changes instructions and examples sent with a request. It may be suitable for improving responses without training the model.",
+            "**RAG** changes information retrieved from external data sources. It may be suitable for answering questions using private, current or changing information.",
+            "**Fine-tuning** changes model behavior through additional training. It may be suitable for improving repeated task patterns, terminology or output consistency.",
+            "**Hybrid AI** combines two or more approaches for applications needing consistent behavior and access to external knowledge."
+          ]
         },
         {
-          "title": "API Model Fine-Tuning",
-          "description": "Fine-tune hosted models such as GPT-4o through the provider's fine-tuning API when you want managed serving and accept provider-side data handling.",
-          "icon": "cloud",
-          "label": "Managed",
-          "metric": "$15K–$45K · 5–10 weeks"
+          "heading": "Should you fine-tune a model or use RAG?",
+          "paragraphs": [
+            "If your AI application needs to answer questions from changing company documents, product information or internal knowledge, RAG may be the better starting point. It retrieves relevant information when a user makes a request.",
+            "Fine-tuning is more suitable when the model needs to learn a particular task pattern, response behavior or output style.",
+            "The two approaches can also work together. A fine-tuned model can handle task-specific behavior while RAG supplies relevant information at the time of the request.",
+            "You can explore our RAG development services here: [https://clickmastersartificialintelligencecompany.com/rag-development-services](https://clickmastersartificialintelligencecompany.com/rag-development-services)"
+          ]
         },
         {
-          "title": "Embedding Model Fine-Tuning",
-          "description": "Improve retrieval quality for RAG and semantic search by adapting embedding models to your domain's vocabulary and relevance judgments.",
-          "icon": "search",
-          "label": "For RAG",
-          "metric": "$8K–$25K · 4–8 weeks",
-          "link": {
-            "label": "Explore RAG development",
-            "href": "/rag-development-services/"
-          }
-        },
-        {
-          "title": "Classifier Fine-Tuning and Domain Pre-Training",
-          "description": "Fine-tune BERT/RoBERTa-class models for high-volume classification, or continue pre-training on domain corpora when vocabulary differs sharply from general text.",
-          "icon": "chart",
-          "label": "Specialized",
-          "metric": "$5K–$120K · 3–20 weeks"
+          "heading": "Do all AI applications need fine-tuning?",
+          "paragraphs": [
+            "No. A well-designed prompt, a suitable base model, structured outputs or an API integration may solve the problem without additional training.",
+            "We consider the least complex approach that can meet the required quality, cost and operational needs."
+          ]
         }
       ]
     },
     {
-      "id": "fine-tuning-vs-rag",
+      "id": "ai-model-fine-tuning-services",
       "type": "rich-text",
-      "eyebrow": "Choosing the Approach",
-      "title": "When fine-tuning is the right tool — and when it isn't",
+      "title": "AI Model Fine-Tuning Services We Provide",
+      "tone": "default",
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "paragraphs": [
+            "Fine-tuning involves more than running a training job. The model, dataset, training method, evaluation process, and deployment environment all affect the result. Our work can include AI services, fine-tuning models on custom data sets, with the approach selected according to the application's requirements.",
+            "Our services focus on adapting AI models to defined business requirements and preparing them for use within software applications."
+          ]
+        },
+        {
+          "heading": "AI Model Fine-Tuning Strategy and ML Consulting",
+          "paragraphs": [
+            "The first step is understanding what the model needs to do and where its current performance falls short.",
+            "Our technical planning considers:"
+          ],
+          "bullets": [
+            "Business objectives and target users.",
+            "The model's current strengths and limitations.",
+            "Existing prompts and application workflows.",
+            "Available training and evaluation data.",
+            "Required output formats and task behavior.",
+            "Data privacy and infrastructure needs.",
+            "Expected usage, latency and operating costs."
+          ],
+          "closingParagraphs": [
+            "We provide planning around the areas covered by ML consulting services specializing in fine tuning generative ai models, including the choice of model, training method, data requirements and evaluation approach.",
+            "We also assess whether prompt optimization, RAG, model selection or fine-tuning is the most suitable route.",
+            "This helps avoid training a model when a simpler change could solve the problem."
+          ]
+        },
+        {
+          "heading": "Supervised Fine-Tuning Services",
+          "paragraphs": [
+            "Supervised fine-tuning (SFT) uses examples that show a model how to respond to specific inputs. Each example can contain an instruction, an input and a preferred output.",
+            "The model learns from these examples during training.",
+            "SFT may be useful for:"
+          ],
+          "bullets": [
+            "Task-specific response generation.",
+            "Document classification.",
+            "Structured information extraction.",
+            "Instruction following.",
+            "Consistent response patterns.",
+            "Domain-specific language and terminology.",
+            "Repeated text transformation tasks."
+          ],
+          "closingParagraphs": [
+            "The quality of the examples matters. Training data should reflect the actual inputs, instructions and outputs the application will encounter."
+          ]
+        },
+        {
+          "heading": "LoRA and QLoRA Fine-Tuning",
+          "paragraphs": [
+            "Parameter-efficient fine-tuning (PEFT) adapts selected model parameters instead of updating the full model. This can reduce training resource requirements.",
+            "Low-Rank Adaptation (LoRA) adds trainable low-rank matrices to selected parts of a model. It updates these smaller components instead of changing all the original model weights. This can reduce memory use and training costs compared with full-parameter fine-tuning.",
+            "Quantized Low-Rank Adaptation (QLoRA) combines quantization with LoRA. It reduces the memory needed to work with the base model while training adapter parameters. It can make some larger-model fine-tuning workflows more practical on limited hardware.",
+            "The right method depends on the selected model, task, available compute and evaluation results. Neither method guarantees a particular performance improvement."
+          ]
+        },
+        {
+          "heading": "Full Fine-Tuning and Domain Adaptation",
+          "paragraphs": [
+            "Full fine-tuning updates a much larger portion of a model's parameters. It may be considered when parameter-efficient methods do not provide the required results and the project has sufficient compute resources.",
+            "It also needs careful evaluation. Extensive training can increase the risk of overfitting or reduce performance on tasks that were not represented in the training data.",
+            "Domain adaptation focuses on improving a model's ability to handle a particular field, terminology or type of task. Depending on the model and data, this may involve continued pre-training, supervised fine-tuning or a combination of approaches.",
+            "We assess the training objective and available data before selecting a method."
+          ]
+        },
+        {
+          "heading": "Custom Training Dataset Preparation",
+          "paragraphs": [
+            "A model can only learn useful patterns from examples that represent the task correctly. This is an important part of ai model training services with custom contextual data fine tuning, where the training examples need to reflect the business context and the work the model must perform.",
+            "Our data preparation work can cover:"
+          ],
+          "bullets": [
+            "Reviewing available business data.",
+            "Selecting relevant training examples.",
+            "Cleaning and normalizing records.",
+            "Removing duplicate or inconsistent examples.",
+            "Converting information into suitable training formats.",
+            "Checking missing fields and incorrect labels.",
+            "Separating training and evaluation datasets.",
+            "Reviewing examples for coverage and quality."
+          ]
+        },
+        {
+          "heading": "How much data is needed to fine-tune an AI model?",
+          "paragraphs": [
+            "There is no fixed dataset size that works for every model and task. A focused experiment may begin with a relatively small set of examples, while more varied tasks may need a larger and more representative dataset.",
+            "The required amount depends on task complexity, model choice, data quality and the performance target. A smaller, carefully reviewed dataset can be more useful than a large collection of inconsistent examples."
+          ]
+        },
+        {
+          "heading": "Data Annotation and Expert Corrections",
+          "paragraphs": [
+            "Some projects need human reviewers to label, classify or correct examples before training. These activities may involve data annotation services for ai model fine tuning, depending on the type of data and the level of specialist review required.",
+            "Data annotation can include:"
+          ],
+          "bullets": [
+            "Assigning categories to text or records.",
+            "Reviewing model-generated responses.",
+            "Checking consistency across labelled examples."
+          ],
+          "closingParagraphs": [
+            "Expert corrections are particularly important when a task depends on specialist knowledge. Annotation guidelines should explain how examples are labelled so that reviewers apply consistent standards.",
+            "Synthetic data may help expand a dataset, but generated examples should be checked before use. Repeating errors from one model in another model's training data can reinforce poor behavior."
+          ]
+        },
+        {
+          "heading": "Model Evaluation and Benchmarking",
+          "paragraphs": [
+            "A training run does not prove that a model has improved. The fine-tuned model needs to be tested against the original model using relevant evaluation examples.",
+            "Depending on the application, evaluation can examine:"
+          ],
+          "bullets": [
+            "Task accuracy.",
+            "Instruction following.",
+            "Output consistency.",
+            "Format compliance.",
+            "Precision, recall and F1 score.",
+            "Response relevance.",
+            "Handling of ambiguous inputs.",
+            "Error and refusal behavior.",
+            "Latency and inference cost.",
+            "Regression on existing tasks."
+          ],
+          "closingParagraphs": [
+            "We consider the baseline, evaluation dataset and target metrics when reviewing results.",
+            "The test data should be kept separate from training examples. This helps show whether the model can handle inputs it has not already seen."
+          ]
+        },
+        {
+          "heading": "AI Model Deployment and API Integration",
+          "paragraphs": [
+            "A fine-tuned model needs a suitable environment before it can support a real application.",
+            "Depending on the selected model and infrastructure, deployment planning may cover:"
+          ],
+          "bullets": [
+            "Hosted model APIs.",
+            "Open-weight model hosting.",
+            "Cloud deployment.",
+            "Private cloud environments.",
+            "On-premise infrastructure.",
+            "Model serving and inference.",
+            "API development and integration.",
+            "Authentication and access controls.",
+            "Monitoring and version management."
+          ],
+          "closingParagraphs": [
+            "We also consider the model's license, provider terms, infrastructure requirements and expected usage before choosing a deployment approach.",
+            "For application integration, explore our AI API development services: [https://clickmastersartificialintelligencecompany.com/ai-api-development](https://clickmastersartificialintelligencecompany.com/ai-api-development)"
+          ]
+        },
+        {
+          "heading": "Fine-Tuning for Generative AI, LLMs and AI Applications",
+          "paragraphs": [
+            "Fine-tuning can support different types of generative AI applications when a model needs more consistent task behavior.",
+            "Potential use cases include:"
+          ],
+          "bullets": [
+            "LLM applications that produce structured responses.",
+            "AI assistants that follow defined business instructions.",
+            "Chatbots with specialized response patterns.",
+            "Document classification and extraction workflows.",
+            "Industry-specific text processing.",
+            "AI applications that combine model behavior with external knowledge."
+          ],
+          "closingParagraphs": [
+            "For related development services, explore our LLM development company services: [https://clickmastersartificialintelligencecompany.com/llm-development-company](https://clickmastersartificialintelligencecompany.com/llm-development-company)",
+            "Explore our generative AI development services: [https://clickmastersartificialintelligencecompany.com/generative-ai-development](https://clickmastersartificialintelligencecompany.com/generative-ai-development)",
+            "Explore our AI chatbot development services: [https://clickmastersartificialintelligencecompany.com/ai-chatbot-development](https://clickmastersartificialintelligencecompany.com/ai-chatbot-development)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-choose-clickmasters",
+      "type": "rich-text",
+      "title": "Why Choose ClickMasters for AI Model Fine-Tuning?",
       "tone": "surface",
       "width": "content",
       "animation": "mask-reveal",
       "layout": "sticky-heading",
       "blocks": [
         {
-          "heading": "Fine-tuning is better when",
           "paragraphs": [
-            "You need a consistent style, tone or persona, a specific output format that prompting does not reliably produce, or task-specific behaviour learned from many high-quality examples."
+            "Choosing an AI development partner involves more than finding someone who can run a training process. The work needs a clear purpose, suitable data, sound technical decisions and a way to evaluate the result.",
+            "If you are comparing ai model fine tuning service providers which ones best, consider whether they assess the problem before training, prepare suitable data, test model performance and plan for deployment and ongoing evaluation. These steps help you judge the engineering approach rather than relying on broad promises."
           ]
         },
         {
-          "heading": "RAG is better when",
+          "heading": "We Assess the Problem Before Recommending Fine-Tuning",
           "paragraphs": [
-            "Your knowledge changes frequently, answers must cite sources, or you work across large and varied document collections. Fine-tuning improves format and style more reliably than it improves factual accuracy."
-          ],
-          "links": [
-            {
-              "label": "RAG vs. fine-tuning explained",
-              "href": "/glossary/rag-vs-fine-tuning/"
-            }
+            "Fine-tuning is not the right answer to every AI performance issue.",
+            "A problem with outdated information may need RAG. A problem with unclear instructions may need prompt changes. A repeated task that remains inconsistent may be a stronger candidate for fine-tuning.",
+            "We consider these differences before recommending a solution."
           ]
         },
         {
-          "heading": "Both together",
+          "heading": "Data Quality Is Part of the Engineering Work",
           "paragraphs": [
-            "For the highest performance, fine-tune the model for style, format and task behaviour while RAG supplies the knowledge to retrieve from."
+            "Training data needs to be relevant, accurate and consistent. Poor examples can teach the wrong behavior.",
+            "We consider dataset preparation, annotation needs, expert corrections, duplicate records, missing information and evaluation data as part of the project."
+          ]
+        },
+        {
+          "heading": "Model Selection Based on Requirements",
+          "paragraphs": [
+            "A larger model is not always the best choice. A smaller model may meet the task requirements with lower inference costs or latency.",
+            "We consider the intended use, model capabilities, licensing, infrastructure and expected usage before selecting an approach."
+          ]
+        },
+        {
+          "heading": "Evaluation Before Deployment",
+          "paragraphs": [
+            "A model should not move into production just because training has finished.",
+            "The results need to be compared with the baseline. Testing should cover normal requests, edge cases, output requirements and relevant performance measures.",
+            "This helps identify improvements and possible regressions before the model becomes part of a live workflow."
+          ]
+        },
+        {
+          "heading": "Ongoing Evaluation and Model Maintenance",
+          "paragraphs": [
+            "Fine-tuning does not end when a model finishes training. Its behavior can change as the application, data, users and base model evolve.",
+            "A model that performed well during testing may face different inputs in production. New business terms, unusual requests and changes to application workflows can reveal problems that were not present in the original evaluation set.",
+            "Overfitting happens when a model learns the training examples too closely and performs poorly on new inputs. Catastrophic forgetting refers to a loss of previously learned capabilities during additional training.",
+            "A suitable training method, representative data and held-out evaluation can help identify these risks. Performance should also be checked on tasks outside the main fine-tuning objective.",
+            "Model drift can occur when real-world inputs or task patterns change over time. Monitoring can help identify changes in input patterns, task accuracy, output consistency, user corrections, error rates, latency and application requirements.",
+            "Model versions, datasets and evaluation results should be tracked so changes can be reviewed. Retraining may be appropriate when the task changes, new representative examples become available or evaluation shows a clear performance gap.",
+            "The total cost of fine-tuning includes more than the training run. Project costs can be affected by dataset preparation, annotation, model selection, compute, training iterations, evaluation, hosting, inference, API usage, monitoring and maintenance."
+          ]
+        },
+        {
+          "heading": "Privacy and Data Governance Considerations",
+          "paragraphs": [
+            "Business datasets may contain confidential information or personal data. Data preparation and deployment planning should account for permissions, access controls, retention and appropriate security measures.",
+            "Depending on the project, this may include data minimization, redaction, access controls, encryption and retention rules. The right approach depends on the data, provider terms, deployment environment and applicable responsibilities.",
+            "The right controls depend on the data, model provider, infrastructure and intended use. Using a private environment alone does not guarantee regulatory compliance."
+          ]
+        },
+        {
+          "heading": "Practical Engineering Experience",
+          "paragraphs": [
+            "ClickMasters brings software development and AI application experience to projects that need more than a standalone model.",
+            "Our confirmed company experience includes:"
           ],
-          "links": [
-            {
-              "label": "Read the RAG vs. fine-tuning enterprise guide",
-              "href": "/rag-vs-fine-tuning-enterprise/"
-            }
+          "bullets": [
+            "200+ Projects",
+            "50+ Clients",
+            "10+ Years",
+            "12+ Industries",
+            "99.9% Uptime"
+          ],
+          "closingParagraphs": [
+            "We consider how a fine-tuned model will work within the wider application, including APIs, user workflows, data sources and deployment requirements."
+          ]
+        },
+        {
+          "heading": "Clear Software Ownership",
+          "paragraphs": [
+            "You own the software we build for you."
           ]
         }
       ]
     },
     {
-      "id": "pricing-reference",
-      "type": "table",
-      "eyebrow": "Transparent Investment",
-      "title": "AI model fine-tuning pricing reference",
-      "description": "Fixed-price ranges by method and model size. Training data preparation is usually the largest cost component.",
-      "tone": "contrast",
-      "width": "wide",
-      "animation": "horizontal-reveal",
-      "variant": "pricing",
-      "columns": [
-        {
-          "key": "scenario",
-          "label": "Fine-Tuning Scenario",
-          "align": "left",
-          "width": "40%"
-        },
-        {
-          "key": "cost",
-          "label": "Cost Range",
-          "align": "left",
-          "width": "30%"
-        },
-        {
-          "key": "timeline",
-          "label": "Timeline",
-          "align": "left",
-          "width": "30%"
-        }
-      ],
-      "rows": [
-        {
-          "id": "lora-7b",
-          "cells": {
-            "scenario": "LoRA / QLoRA on 7B model (e.g. Llama 3 8B)",
-            "cost": "$8,000 – $25,000",
-            "timeline": "4–8 weeks"
-          },
-          "highlighted": true,
-          "badge": "Most common"
-        },
-        {
-          "id": "lora-13b",
-          "cells": {
-            "scenario": "LoRA / QLoRA on 13B model",
-            "cost": "$12,000 – $35,000",
-            "timeline": "5–10 weeks"
-          }
-        },
-        {
-          "id": "lora-70b",
-          "cells": {
-            "scenario": "LoRA / QLoRA on 70B model",
-            "cost": "$20,000 – $60,000",
-            "timeline": "8–14 weeks"
-          }
-        },
-        {
-          "id": "full-small",
-          "cells": {
-            "scenario": "Full fine-tuning (7B–13B, small dataset)",
-            "cost": "$15,000 – $40,000",
-            "timeline": "6–12 weeks"
-          }
-        },
-        {
-          "id": "full-large",
-          "cells": {
-            "scenario": "Full fine-tuning (70B+, enterprise)",
-            "cost": "$40,000 – $120,000",
-            "timeline": "10–20 weeks"
-          }
-        },
-        {
-          "id": "gpt4o",
-          "cells": {
-            "scenario": "OpenAI GPT-4o fine-tuning (API)",
-            "cost": "$15,000 – $45,000",
-            "timeline": "5–10 weeks"
-          }
-        },
-        {
-          "id": "embedding",
-          "cells": {
-            "scenario": "Embedding model fine-tuning (for RAG)",
-            "cost": "$8,000 – $25,000",
-            "timeline": "4–8 weeks"
-          }
-        },
-        {
-          "id": "classifier",
-          "cells": {
-            "scenario": "Classifier fine-tuning (BERT, RoBERTa)",
-            "cost": "$5,000 – $20,000",
-            "timeline": "3–7 weeks"
-          }
-        },
-        {
-          "id": "instruction",
-          "cells": {
-            "scenario": "Instruction fine-tuning (custom chat model)",
-            "cost": "$15,000 – $50,000",
-            "timeline": "5–12 weeks"
-          }
-        },
-        {
-          "id": "continued-pretraining",
-          "cells": {
-            "scenario": "Continued pre-training (domain adaptation)",
-            "cost": "$30,000 – $120,000",
-            "timeline": "10–20 weeks"
-          }
-        }
-      ],
-      "note": "Ranges reflect ClickMasters' fixed-price project fees. GPU compute and API fees are separate and estimated during discovery.",
-      "cta": {
-        "label": "See the full fine-tuning cost breakdown",
-        "href": "/ai-model-fine-tuning-cost/"
-      }
-    },
-    {
-      "id": "delivery-process",
-      "type": "process",
-      "eyebrow": "How We Deliver",
-      "title": "From baseline to a fine-tuned model that measurably wins",
+      "id": "ai-model-fine-tuning-process",
+      "type": "rich-text",
+      "title": "Our AI Model Fine-Tuning Process",
       "tone": "default",
-      "width": "wide",
-      "animation": "stagger",
-      "variant": "vertical-timeline",
-      "steps": [
+      "width": "content",
+      "animation": "mask-reveal",
+      "layout": "sticky-heading",
+      "blocks": [
         {
-          "number": "01",
-          "title": "Baseline and method selection",
-          "description": "We measure how well prompting and RAG perform on your task, agree quantitative targets, and choose the fine-tuning method and base model.",
-          "deliverables": [
-            "Baseline evaluation",
-            "Agreed performance targets",
-            "Fixed-price proposal"
+          "paragraphs": [
+            "A structured process helps connect the business objective to the training data, model behavior and production requirements."
           ]
         },
         {
-          "number": "02",
-          "title": "Dataset preparation",
-          "description": "We collect, clean, label or synthesize training examples and hold out an evaluation set that reflects real usage.",
-          "deliverables": [
-            "Training dataset",
-            "Held-out evaluation set"
+          "heading": "Paid Discovery and Requirements",
+          "paragraphs": [
+            "We review your use case, current AI workflow, performance problems and expected outcomes. This includes understanding the model, available data, existing prompts, user requirements and application environment."
           ]
         },
         {
-          "number": "03",
-          "title": "Training and evaluation",
-          "description": "We train, compare runs against the baseline and targets, and diagnose gaps in data quality or method before sign-off.",
-          "deliverables": [
-            "Model weights or adapters",
-            "Evaluation report"
+          "heading": "Model and Method Selection",
+          "paragraphs": [
+            "We assess the available base models and identify a suitable training approach. Depending on the requirements, this may involve supervised fine-tuning, parameter-efficient methods such as LoRA or QLoRA, or another supported adaptation method.",
+            "We also consider whether prompting, RAG or a hybrid architecture would better address the problem."
           ]
         },
         {
-          "number": "04",
-          "title": "Deployment and retraining plan",
-          "description": "We deploy the model to your infrastructure or provider and define the triggers for retraining as tasks, data or base models change.",
-          "deliverables": [
-            "Serving setup",
-            "Retraining triggers and pipeline"
+          "heading": "Data Preparation and Annotation",
+          "paragraphs": [
+            "We review the available dataset and prepare examples for the selected training objective. This may include cleaning, deduplication, formatting, annotation, expert corrections and data validation.",
+            "We also establish separate training and evaluation datasets so that model performance can be tested fairly."
+          ]
+        },
+        {
+          "heading": "Model Training and Evaluation",
+          "paragraphs": [
+            "We configure the selected training approach and evaluate the resulting model against the original baseline.",
+            "Testing focuses on the agreed task requirements. We review output quality, consistency, instruction following, edge cases and relevant performance measures.",
+            "If the results reveal problems, the data or training approach may need further refinement."
+          ]
+        },
+        {
+          "heading": "Deployment and Integration",
+          "paragraphs": [
+            "Once the model has been evaluated, we prepare it for the intended application environment. This may include model hosting, inference configuration, API integration, access controls and application testing.",
+            "The deployment approach depends on the selected model, infrastructure and operating requirements."
+          ]
+        },
+        {
+          "heading": "Handover and Ongoing Improvement",
+          "paragraphs": [
+            "We prepare the agreed handover materials and discuss the model's operation and maintenance needs.",
+            "Ongoing work may include monitoring, evaluation, dataset updates, model version changes, inference optimization and retraining when justified.",
+            "A new training cycle should be based on evidence of changed requirements or declining performance, not performed automatically without a reason."
           ]
         }
       ]
@@ -341,80 +460,66 @@
     {
       "id": "fine-tuning-faqs",
       "type": "faq",
-      "eyebrow": "Frequently Asked",
-      "title": "Questions about AI model fine-tuning",
+      "title": "Frequently Asked Questions About AI Model Fine-Tuning Services",
       "tone": "default",
       "width": "content",
       "animation": "fade-up",
       "variant": "indexed",
       "items": [
         {
-          "question": "How much does AI model fine-tuning cost?",
-          "answer": "$5,000–$120,000 depending on model size and method. LoRA fine-tuning on 7B–13B models: $8,000–$35,000. Full fine-tuning on large models: $40,000–$120,000. Training data collection usually represents the largest cost component."
+          "question": "What are AI model fine-tuning services?",
+          "answer": "AI model fine-tuning services adapt an existing pre-trained model to a specific task or application. The work can include model selection, training data preparation, supervised fine-tuning, parameter-efficient adaptation, evaluation and deployment. The goal is to improve defined model behaviors rather than build a foundation model from scratch."
         },
         {
-          "question": "Do we need fine-tuning or will prompt engineering and RAG work?",
-          "answer": "Try prompt engineering and RAG first — they're cheaper and faster. Fine-tuning adds the most value when the model needs to learn a specific style or output format that prompting doesn't reliably produce."
+          "question": "When should a business fine-tune an AI model instead of using RAG or prompt engineering?",
+          "answer": "Prompt engineering is a sensible starting point when clearer instructions may solve the problem. RAG is often better when an application needs information from private or frequently changing sources. Fine-tuning may be suitable when a model needs more consistent behavior on a repeated task and high-quality training examples are available. Some applications benefit from combining these approaches."
         },
         {
-          "question": "How long does fine-tuning take?",
-          "answer": "3–20 weeks depending on dataset preparation and model size. Dataset preparation is typically the longest phase."
+          "question": "How much data is needed to fine-tune an AI model?",
+          "answer": "There is no universal minimum. The amount depends on the model, task complexity, training method and quality of the examples. A focused task may be tested with a small dataset, while broader tasks need more varied examples. Data quality, accurate labels and representative edge cases matter more than simply increasing dataset size."
         },
         {
-          "question": "How many training examples does fine-tuning require?",
-          "answer": "Depends on the task. Classification: 500–2,000 per class. Instruction following: 1,000–10,000. Domain adaptation: 500–5,000."
+          "question": "What is the difference between supervised fine-tuning, LoRA and QLoRA?",
+          "answer": "Supervised fine-tuning trains a model using examples of desired inputs and outputs. LoRA is a parameter-efficient method that trains smaller adapter components rather than updating all model parameters. QLoRA combines quantization with LoRA to reduce memory requirements further. They describe different parts of a training approach and are not interchangeable terms."
         },
         {
-          "question": "Can fine-tuning work with proprietary data that can't leave our servers?",
-          "answer": "Yes — self-hosted LoRA fine-tuning on Llama 3 or Mistral keeps all training data within your infrastructure, on your cloud account or on-premises GPU servers."
+          "question": "How much do AI model fine-tuning services cost?",
+          "answer": "The cost depends on the model, dataset condition, annotation needs, training method, compute, evaluation, deployment and expected usage. Data preparation and expert review can be significant parts of the work. We define the requirements and scope before estimating the project cost. Discovery is a paid first step. The discovery fee is adjusted against the project cost if you proceed with us."
         },
         {
-          "question": "Who owns the fine-tuned model weights?",
-          "answer": "You do — ClickMasters transfers model weights, training code, evaluation scripts and dataset preparation pipelines at project close."
+          "question": "Can you fine-tune an AI model using private business data?",
+          "answer": "Private business data may be used when the organization has the necessary rights and permissions and the selected model and infrastructure support the intended handling requirements. The process may involve data minimization, redaction, access controls, encryption and retention rules. The right approach depends on the data, provider terms, deployment environment and applicable responsibilities."
+        },
+        {
+          "question": "How do you measure whether fine-tuning has improved an AI model?",
+          "answer": "We compare the original model with the fine-tuned version using the same evaluation cases. Depending on the task, we can assess accuracy, output consistency, instruction following, format compliance, edge cases, latency and inference cost. Evaluation examples should be kept separate from training data. This helps identify genuine improvements and possible regressions."
+        },
+        {
+          "question": "Does a fine-tuned AI model need ongoing monitoring and retraining?",
+          "answer": "A deployed model should be monitored against its intended tasks and performance requirements. Monitoring can help identify changing inputs, new failure patterns, increased costs and declining quality. Retraining may be needed when the data, task or requirements change, but it should be based on evaluation rather than a fixed schedule without evidence."
         }
       ]
     },
     {
-      "id": "consultation",
-      "type": "cta",
-      "eyebrow": "Start With a Free Assessment",
-      "heading": "Find out whether fine-tuning will beat your baseline",
-      "text": "Describe your task and the data you have. An engineer will reply within one business day with a recommended method, data requirements and a budget range.",
+      "id": "discuss-your-ai-model-fine-tuning-project",
+      "type": "rich-text",
+      "title": "Discuss Your AI Model Fine-Tuning Project",
       "tone": "contrast",
-      "width": "wide",
-      "animation": "fade-scale",
-      "primaryCta": {
-        "label": "Get Your Free Fine-Tuning Assessment",
-        "href": "/contact/"
-      },
-      "secondaryCta": {
-        "label": "Email the Engineering Team",
-        "href": "mailto:hello@clickmastersartificialintelligencecompany.com"
-      },
-      "contactEmail": "hello@clickmastersartificialintelligencecompany.com",
-      "variant": "orbital"
-    }
-  ],
-  "relatedPages": [
-    {
-      "title": "AI Model Fine-Tuning Cost",
-      "description": "Detailed pricing by method and model size.",
-      "href": "/ai-model-fine-tuning-cost/"
-    },
-    {
-      "title": "RAG vs. Fine-Tuning for Enterprise",
-      "description": "How to choose between retrieval and training.",
-      "href": "/rag-vs-fine-tuning-enterprise/"
-    },
-    {
-      "title": "LLM Development Company",
-      "description": "Production LLM integration, RAG and fine-tuning.",
-      "href": "/llm-development-company/"
-    },
-    {
-      "title": "Fine-Tuning Glossary Entry",
-      "description": "What fine-tuning is and how it works.",
-      "href": "/glossary/fine-tuning/"
+      "width": "content",
+      "animation": "fade-up",
+      "layout": "sticky-heading",
+      "blocks": [
+        {
+          "paragraphs": [
+            "If your AI application needs more consistent task performance, specialized response patterns or a model adapted to your business requirements, ClickMasters can help assess the right approach.",
+            "Tell us about your application, the problem you are trying to solve and the data available for the project. We can discuss the model options, training requirements, evaluation process and deployment needs.",
+            "**ClickMasters**",
+            "Email: [hello@clickmastersartificialintelligencecompany.com](mailto:hello@clickmastersartificialintelligencecompany.com)",
+            "Phone: [+1 325 202 4074](tel:+13252024074)",
+            "Start a Conversation About Your AI Model Fine-Tuning Requirements."
+          ]
+        }
+      ]
     }
   ]
 }
