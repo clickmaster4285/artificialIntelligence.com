@@ -104,7 +104,8 @@ const nextConfig: NextConfig = {
         ],
         destination:
           "https://clickmastersartificialintelligencecompany.com/:path*",
-        permanent: true,
+        // `permanent: true` would send a 308; this host needs a literal 301.
+        statusCode: 301,
       },
     ];
   },
