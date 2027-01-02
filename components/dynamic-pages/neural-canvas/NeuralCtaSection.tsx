@@ -431,7 +431,7 @@ export function NeuralCtaSection({
               <h2
                 className={cn(
                   "max-w-[900px]",
-                  "text-[clamp(2.8rem,6.4vw,7.2rem)]",
+                  "text-[clamp(2.4rem,4.8vw,5rem)]",
                   "font-semibold",
                   "leading-[0.92]",
                   "tracking-[-0.065em]",

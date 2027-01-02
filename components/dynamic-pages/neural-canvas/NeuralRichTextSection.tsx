@@ -208,13 +208,16 @@ function EditorialBlock({
           {block.heading && (
             <h3
               className={cn(
-                "max-w-3xl",
-                "text-2xl",
+                "relative max-w-3xl",
+                "border-l-2 border-[var(--neural-secondary)]",
+                "pl-5",
+                "text-xl",
                 "font-semibold",
-                "leading-[1.15]",
-                "tracking-[-0.04em]",
-                "text-white",
-                "sm:text-4xl",
+                "leading-[1.2]",
+                "tracking-[-0.03em]",
+                "!text-white",
+                "shadow-[inset_1px_0_18px_-10px_var(--neural-secondary)]",
+                "sm:text-3xl",
               )}
             >
               {block.heading}
@@ -783,7 +786,7 @@ export function NeuralRichTextSection({
                     index={
                       sectionIndex
                     }
-                    size="large"
+                      size={section.headingSize ?? "large"}
                   />
                 </div>
 

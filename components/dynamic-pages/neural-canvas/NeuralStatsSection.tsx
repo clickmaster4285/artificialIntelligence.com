@@ -367,7 +367,7 @@ function StatCard({
               "block",
               "bg-[linear-gradient(120deg,#fff,var(--neural-secondary),var(--neural-highlight))]",
               "bg-clip-text",
-              "text-[clamp(3.5rem,6vw,6.5rem)]",
+              "text-[clamp(2.75rem,4.5vw,4.5rem)]",
               "font-semibold",
               "leading-none",
               "tracking-[-0.075em]",
@@ -532,9 +532,9 @@ export function NeuralStatsSection({
         "overflow-hidden",
         "border-b border-white/[0.065]",
         "bg-[#050507]",
-        "px-5 py-8",
-        "sm:px-8 sm:py-10",
-        "lg:px-12 lg:py-12",
+        "px-5 py-6",
+        "sm:px-8 sm:py-8",
+        "lg:px-12 lg:py-10",
       )}
     >
       {/* Background typography */}
@@ -577,7 +577,7 @@ export function NeuralStatsSection({
           "mx-auto max-w-[1440px]",
         )}
       >
-        <div className="mb-10 sm:mb-12 lg:mb-14">
+        <div className="mb-8 sm:mb-10 lg:mb-12">
           <SectionHeading
             eyebrow={section.eyebrow}
             title={
@@ -585,7 +585,7 @@ export function NeuralStatsSection({
               "Measured impact"
             }
             index={sectionIndex}
-            size="large"
+            size="default"
           />
         </div>
 
