@@ -111,6 +111,7 @@ import predictiveAnalyticsServicesPage from "./predictive-analytics-services.jso
 import aiRecommendationEngineDevelopmentPage from "./ai-recommendation-engine-development.json";
 import ragDevelopmentServicesPage from "./rag-development-services.json";
 import naturalLanguageProcessingServicesPage from "./natural-language-processing-services.json";
+import nlpDevelopmentServicesPage from "./nlp-development-services.json";
 import sentimentAnalysisServicesPage from "./sentiment-analysis-services.json";
 import semanticSearchDevelopmentPage from "./semantic-search-development.json";
 import aiChatbotDevelopmentPage from "./ai-chatbot-development.json";
@@ -240,6 +241,7 @@ predictiveAnalyticsServicesPage as DynamicPageData,
 aiRecommendationEngineDevelopmentPage as DynamicPageData,
 ragDevelopmentServicesPage as DynamicPageData,
 naturalLanguageProcessingServicesPage as DynamicPageData,
+nlpDevelopmentServicesPage as DynamicPageData,
 sentimentAnalysisServicesPage as DynamicPageData,
 semanticSearchDevelopmentPage as DynamicPageData,
 aiChatbotDevelopmentPage as DynamicPageData,

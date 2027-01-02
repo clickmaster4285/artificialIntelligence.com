@@ -1006,7 +1006,7 @@ export function NeuralCanvasHero({
       ref={heroRef}
       className={cn(
         "relative isolate",
-        "min-h-[calc(82svh-5rem)]",
+        "min-h-[calc(100svh-5rem)]",
         "overflow-hidden",
         "border-b border-white/[0.07]",
         "bg-[#030406]",
@@ -1121,7 +1121,7 @@ export function NeuralCanvasHero({
             <h1
               className={cn(
                 "max-w-[860px]",
-                "text-[clamp(2.25rem,10vw,3.35rem)] sm:text-[clamp(3.35rem,6.2vw,7rem)]",
+                "text-[clamp(2.25rem,10vw,3.35rem)] sm:text-[clamp(3.35rem,5vw,4.25rem)]",
                 "break-words [hyphens:auto]",
                 "font-semibold",
                 "leading-[0.92]",
@@ -1240,13 +1240,13 @@ export function NeuralCanvasHero({
                     key={`${paragraph.slice(0, 30)}-${paragraphIndex}`}
                     className={cn(
                       paragraphIndex === 0
-                        ? "mt-5"
-                        : "mt-4",
+                        ? "mt-4"
+                        : "mt-3",
                       "max-w-[660px]",
-                      "text-base",
-                      "leading-[1.8]",
+                      "text-[15px]",
+                      "leading-[1.65]",
                       "text-white/52",
-                      "sm:text-lg",
+                      "sm:text-base",
                     )}
                   >
                     {paragraph}

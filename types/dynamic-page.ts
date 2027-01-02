@@ -209,6 +209,8 @@ export interface RichTextSection extends BaseSection {
     | "sticky-heading"
     | "editorial";
 
+  headingSize?: "default" | "large";
+
   blocks: RichTextBlock[];
 }
 
