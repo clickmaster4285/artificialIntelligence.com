@@ -25,10 +25,12 @@ export async function generateMetadata(): Promise<Metadata> {
   const config = await getCmsSiteConfig();
   return {
     metadataBase: new URL(siteUrl),
-    // Code-owned: the CMS website name is an admin label, not the brand title.
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     alternates: pageAlternates("/"),
+    verification: {
+      google: "paT7Er8igpJzdL8AVDlkStJLLEoUIbkY0Kvtau2iFKs",
+    },
     icons: {
       icon: config?.website.favicon || "/favicon.ico",
     },
